@@ -295,6 +295,18 @@ export class AuthClient {
   }
 
   /**
+   * Ask the server to send a new email-verification link. Works signed in or
+   * out. The server answers the same whether or not the address exists or is
+   * already verified (no account enumeration).
+   * @param {Object} options
+   * @param {string} options.email
+   */
+  async resendVerification({ email } = {}) {
+    if (!email) throw new AuthenticationError('Email is required');
+    return await this.http.post('/auth/resend-verification', { email: email.trim() });
+  }
+
+  /**
    * Change the logged-in user's email address. Requires the current
    * password (the email is how an account is recovered). The new address
    * starts unverified and is sent a verification link.

@@ -23,7 +23,13 @@ export const PREF_GROUPS = [
   { key: "general", label: "General" },
   { key: "composing", label: "Composing" },
   { key: "feed", label: "Feed" },
-  { key: "contentWarnings", label: "Content warnings" },
+  {
+    key: "contentWarnings",
+    label: "Content warnings",
+    // Shown under the group heading, not under one row -- it describes all
+    // the rows below (it used to sit under Spoilers and read as Spoilers-only).
+    hint: "For posts with each warning: show them, warn first, or hide them.",
+  },
   { key: "notifications", label: "Notifications" },
 ];
 
@@ -104,12 +110,11 @@ export const PREFS = [
   // Content warnings (nested under prefs.contentWarnings.*): what to do with
   // posts carrying each warning. "warn" = show the warning, tap to read;
   // "hide" = collapse to one line.
-  ...CW_CATEGORIES.map((c, i) => ({
+  ...CW_CATEGORIES.map((c) => ({
     key: `contentWarnings.${c.key}`,
     group: "contentWarnings",
     type: "select",
     label: c.label,
-    ...(i === 0 ? { hint: "For posts with each warning: show them, warn first, or hide them." } : {}),
     options: CW_CHOICES,
     default: "warn",
   })),
