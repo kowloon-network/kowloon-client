@@ -489,9 +489,12 @@ export class ActivitiesClient {
     if (icon !== undefined) object.icon = icon;
     if (image !== undefined) object.image = image;
     if (membershipPolicy !== undefined) object.rsvpPolicy = membershipPolicy;
+    // Inside `object`: the Update handler only patches from activity.object.
+    // On the activity itself it was ignored, so visibility changes never
+    // saved (2026-11-29 audit).
+    if (to !== undefined) object.to = to;
 
     const activity = { type: 'Update', objectType: 'Group', target: groupId, object };
-    if (to !== undefined) activity.to = to;
 
     return await this._post(activity);
   }
