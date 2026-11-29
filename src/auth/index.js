@@ -106,6 +106,13 @@ export class AuthClient {
       acceptTerms,
     });
 
+    // Servers that require email verification create the account but hold
+    // it until the link is clicked: no token yet. That's success, not an
+    // error -- throwing here showed "Registration failed" for an account
+    // that existed, after the invite was spent (2026-11-29 audit).
+    if (response.requiresVerification) {
+      return { requiresVerification: true, message: response.message || null, user: response.user || null };
+    }
     if (!response.token) {
       throw new AuthenticationError('Registration failed - no token received');
     }
