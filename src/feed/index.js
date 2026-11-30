@@ -317,6 +317,35 @@ export class FeedClient {
     return await this.http.get('/discovery');
   }
 
+  /**
+   * The Discover FEED: a seeded, mostly-random mix of posts, groups, circles,
+   * people, media rows and curated picks the viewer isn't already reading.
+   * Works signed out (public content only).
+   *
+   * First call: no options -> the server picks a seed and anchors at now.
+   * To page, pass back the response's `next` ({ seed, anchor, page }).
+   * Pull-to-refresh = call again with no seed/anchor (a new shuffle).
+   *
+   * @param {Object} [options]
+   * @param {number} [options.seed] - shuffle seed from a previous response
+   * @param {string} [options.anchor] - ISO time from a previous response
+   * @param {number} [options.page] - 0-based page
+   * @param {number} [options.limit] - slots per page (default 20)
+   * @returns {Promise<Object>} { seed, anchor, page, next: {seed, anchor, page}|null,
+   *   items: [{ kind: 'post', post } | { kind: 'group', group } | { kind: 'circle', circle }
+   *   | { kind: 'person', person } | { kind: 'media', posts: [post] }] } -- any item
+   *   may carry `pick: { by, note }` (curated by the server's admins)
+   */
+  async getDiscoverFeed(options = {}) {
+    const { seed, anchor, page, limit } = options;
+    const params = {};
+    if (seed !== undefined && seed !== null) params.seed = seed;
+    if (anchor) params.anchor = anchor;
+    if (page !== undefined && page !== null) params.page = page;
+    if (limit) params.limit = limit;
+    return await this.http.get('/discover/feed', { params });
+  }
+
   // ---- Remote Server Browsing ----
 
   /**

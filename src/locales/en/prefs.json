@@ -22,6 +22,10 @@
       "label": "Home screen",
       "hint": "Which screen opens when you launch the app."
     },
+    "discoverable": {
+      "label": "Suggest me in Discover",
+      "hint": "Let people browsing Discover see your profile and add you to a circle."
+    },
     "defaultPostType": {
       "label": "Default post type",
       "hint": "Which type the composer opens to."

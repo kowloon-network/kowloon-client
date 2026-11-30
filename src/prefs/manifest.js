@@ -62,6 +62,14 @@ export const PREFS = [
     options: HOME_SCREEN_OPTIONS,
     default: "discover",
   },
+  {
+    key: "discoverable",
+    group: "general",
+    type: "toggle",
+    label: "Suggest me in Discover",
+    hint: "Let people browsing Discover see your profile and add you to a circle.",
+    default: true,
+  },
 
   // Composing
   {
