@@ -50,6 +50,8 @@ import pages from "./en/pages.json";
 import server from "./en/server.json";
 import users from "./en/users.json";
 import pics from "./en/pics.json";
+import admin from "./en/admin.json";
+import adminContent from "./en/adminContent.json";
 
 export const en = {
   a11y,
@@ -84,6 +86,8 @@ export const en = {
   server,
   users,
   pics,
+  admin,
+  adminContent,
 };
 
 // Languages the apps offer. English is the only one until a translation
