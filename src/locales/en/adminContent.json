@@ -284,26 +284,86 @@
       "status": "Status Colors"
     },
     "token": {
-      "base100": { "label": "Page Background", "hint": "The main background behind all content" },
-      "base200": { "label": "Card Background", "hint": "Cards, panels, and hover states" },
-      "base300": { "label": "Borders & Dividers", "hint": "Lines between sections and around boxes" },
-      "baseContent": { "label": "Body Text", "hint": "The default text color" },
-      "primary": { "label": "Primary Color", "hint": "Buttons, links, and highlights" },
-      "primaryContent": { "label": "Text on Primary", "hint": "Text and icons shown on the primary color" },
-      "secondary": { "label": "Secondary Color", "hint": "Sidebar and secondary buttons" },
-      "secondaryContent": { "label": "Text on Secondary", "hint": "Text and icons shown on the secondary color" },
-      "accent": { "label": "Accent Color", "hint": "Extra highlights and decorative touches" },
-      "accentContent": { "label": "Text on Accent", "hint": "Text and icons shown on the accent color" },
-      "neutral": { "label": "Dark Surface", "hint": "Dark menus and panels" },
-      "neutralContent": { "label": "Text on Dark Surface", "hint": "Text and icons on dark panels" },
-      "info": { "label": "Info Color", "hint": "Informational messages" },
-      "infoContent": { "label": "Text on Info", "hint": "" },
-      "success": { "label": "Success Color", "hint": "Confirmations and successful actions" },
-      "successContent": { "label": "Text on Success", "hint": "" },
-      "warning": { "label": "Warning Color", "hint": "Warnings and caution messages" },
-      "warningContent": { "label": "Text on Warning", "hint": "" },
-      "error": { "label": "Error Color", "hint": "Errors and destructive actions" },
-      "errorContent": { "label": "Text on Error", "hint": "" }
+      "base100": {
+        "label": "Page Background",
+        "hint": "The main background behind all content"
+      },
+      "base200": {
+        "label": "Card Background",
+        "hint": "Cards, panels, and hover states"
+      },
+      "base300": {
+        "label": "Borders & Dividers",
+        "hint": "Lines between sections and around boxes"
+      },
+      "baseContent": {
+        "label": "Body Text",
+        "hint": "The default text color"
+      },
+      "primary": {
+        "label": "Primary Color",
+        "hint": "Buttons, links, and highlights"
+      },
+      "primaryContent": {
+        "label": "Text on Primary",
+        "hint": "Text and icons shown on the primary color"
+      },
+      "secondary": {
+        "label": "Secondary Color",
+        "hint": "Sidebar and secondary buttons"
+      },
+      "secondaryContent": {
+        "label": "Text on Secondary",
+        "hint": "Text and icons shown on the secondary color"
+      },
+      "accent": {
+        "label": "Accent Color",
+        "hint": "Extra highlights and decorative touches"
+      },
+      "accentContent": {
+        "label": "Text on Accent",
+        "hint": "Text and icons shown on the accent color"
+      },
+      "neutral": {
+        "label": "Dark Surface",
+        "hint": "Dark menus and panels"
+      },
+      "neutralContent": {
+        "label": "Text on Dark Surface",
+        "hint": "Text and icons on dark panels"
+      },
+      "info": {
+        "label": "Info Color",
+        "hint": "Informational messages"
+      },
+      "infoContent": {
+        "label": "Text on Info",
+        "hint": ""
+      },
+      "success": {
+        "label": "Success Color",
+        "hint": "Confirmations and successful actions"
+      },
+      "successContent": {
+        "label": "Text on Success",
+        "hint": ""
+      },
+      "warning": {
+        "label": "Warning Color",
+        "hint": "Warnings and caution messages"
+      },
+      "warningContent": {
+        "label": "Text on Warning",
+        "hint": ""
+      },
+      "error": {
+        "label": "Error Color",
+        "hint": "Errors and destructive actions"
+      },
+      "errorContent": {
+        "label": "Text on Error",
+        "hint": ""
+      }
     },
     "postColor": {
       "note": "Note Posts",
@@ -314,11 +374,26 @@
     }
   },
   "rsvp": {
-    "open": { "label": "Open", "summary": "Anyone who can see the group can join immediately." },
-    "serverOpen": { "label": "Server-open", "summary": "Server members join immediately; others need admin approval." },
-    "serverApproval": { "label": "Server approval", "summary": "Server members need no approval; remote users do." },
-    "approvalOnly": { "label": "Approval only", "summary": "Every join request needs admin approval." },
-    "inviteOnly": { "label": "Invite only", "summary": "No one can join without an admin's invitation." }
+    "open": {
+      "label": "Open",
+      "summary": "Anyone who can see the group can join immediately."
+    },
+    "serverOpen": {
+      "label": "Server-open",
+      "summary": "Members of this server join immediately; people from other servers need approval."
+    },
+    "serverApproval": {
+      "label": "Server approval",
+      "summary": "Only members of this server can join, and each request needs approval."
+    },
+    "approvalOnly": {
+      "label": "Approval only",
+      "summary": "Every join request needs approval."
+    },
+    "inviteOnly": {
+      "label": "Invite only",
+      "summary": "No one can ask to join; admins add members."
+    }
   },
   "rsvpSelect": {
     "open": "Open",

@@ -95,24 +95,24 @@
   },
   "rsvpSummary": {
     "open": "Anyone who can see the group can join immediately.",
-    "serverOpen": "Server members join immediately; others need admin approval.",
-    "serverApproval": "Server members need no approval; remote users do.",
-    "approvalOnly": "Every join request needs admin approval.",
-    "inviteOnly": "No one can join without an admin's invitation."
+    "serverOpen": "Members of this server join immediately; people from other servers need approval.",
+    "serverApproval": "Only members of this server can join, and each request needs approval.",
+    "approvalOnly": "Every join request needs approval.",
+    "inviteOnly": "No one can ask to join; admins add members."
   },
   "policyOption": {
     "open": "Open — anyone can join",
-    "serverOpen": "Server members only",
-    "serverApproval": "Approval required",
-    "approvalOnly": "By invitation only",
-    "inviteOnly": "Invite only — admin adds members"
+    "serverOpen": "Server-open — this server joins freely, others need approval",
+    "serverApproval": "Server approval — this server only, with approval",
+    "approvalOnly": "Approval only — every request needs approval",
+    "inviteOnly": "Invite only — admins add members"
   },
   "policyLabel": {
     "open": "Open — anyone can join",
-    "serverOpen": "Server members join freely",
-    "serverApproval": "Server members free, others approved",
-    "approvalOnly": "Approval required",
-    "inviteOnly": "Invite only"
+    "serverOpen": "Server-open — this server joins freely, others need approval",
+    "serverApproval": "Server approval — this server only, with approval",
+    "approvalOnly": "Approval only — every request needs approval",
+    "inviteOnly": "Invite only — admins add members"
   },
   "visOption": {
     "public": "Public",
@@ -128,9 +128,9 @@
   },
   "policyShort": {
     "open": "Open",
-    "serverOpen": "Server members",
-    "serverApproval": "Approval required",
-    "approvalOnly": "By invitation",
+    "serverOpen": "Server-open",
+    "serverApproval": "Server approval",
+    "approvalOnly": "Approval only",
     "inviteOnly": "Invite only"
   },
   "rejectConfirm": "Reject this request? {{name}} won't be added to the group.",
