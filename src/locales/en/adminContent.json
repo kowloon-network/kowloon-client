@@ -136,6 +136,8 @@
     "emptyTable": "No posts found",
     "couldNotLoad": "Couldn't load posts.",
     "couldNotLoadOne": "Couldn't load this post.",
+    "couldNotCreate": "Couldn't create the post.",
+    "confirmDelete": "Delete post?",
     "notFound": "Post not found.",
     "onlyServer": "Only posts this server created can be edited here.",
     "saveFailed": "Failed to save post",
