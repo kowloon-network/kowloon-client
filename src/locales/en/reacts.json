@@ -1,1 +1,15 @@
-{}
+{
+  "title": "Reactions",
+  "empty": "No reactions yet.",
+  "loadFailed": "Couldn't load reactions.",
+  "failed": "Reaction failed.",
+  "summary_one": "{{emojis}}: {{count}} reaction",
+  "summary_other": "{{emojis}}: {{count}} reactions",
+  "emojiCount_one": "{{emoji}}: {{count}} reaction",
+  "emojiCount_other": "{{emoji}}: {{count}} reactions",
+  "a11y": {
+    "showWho": "Shows who reacted",
+    "reactor": "{{name}} reacted {{emoji}}",
+    "longPressHint": "Long-press to choose a reaction"
+  }
+}

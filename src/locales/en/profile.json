@@ -141,7 +141,7 @@
   "addedToCircle": "Added {{name}} to {{circle}}",
   "addToCircleFailed": "Couldn't add to {{circle}}",
   "view": "View",
-  "searchCircles": "Search your circles...",
+  "searchCircles": "Search your circles…",
   "noCirclesCreateFirst": "No circles yet. Create one first.",
   "noCirclesMatch": "No circles match.",
   "memberCount_one": "{{count, number}} member",
