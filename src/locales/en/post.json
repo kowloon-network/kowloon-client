@@ -1,0 +1,15 @@
+{
+  "empty": "No posts yet.",
+  "emptyCircle": "Nothing from your circle members yet. Posts will appear here as they come in.",
+  "emptyFiltered": "No posts of the selected types.",
+  "reply": "Reply",
+  "replies": "Reply",
+  "replies_other": "Replies",
+  "replyCount": "{{count}} Reply",
+  "replyCount_other": "{{count}} Replies",
+  "react": "React",
+  "bookmark": "Bookmark",
+  "share": "Share",
+  "noReplies": "No replies yet.",
+  "untitledEvent": "Untitled Event"
+}

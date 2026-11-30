@@ -1,0 +1,11 @@
+{
+  "skipToContent": "Skip to content",
+  "openMenu": "Open menu",
+  "closeMenu": "Close menu",
+  "notifications": "Notifications",
+  "userMenu": "User menu",
+  "closeSelf": "Close",
+  "gps": "Detect location via GPS",
+  "notificationCount": "{{count}} unread notification",
+  "notificationCount_other": "{{count}} unread notifications"
+}

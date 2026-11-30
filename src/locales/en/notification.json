@@ -1,0 +1,11 @@
+{
+  "empty": "No notifications.",
+  "markRead": "Mark read",
+  "dismiss": "Dismiss",
+  "mention": "Mentioned you",
+  "react": "Reacted to your post",
+  "follow": "Followed you",
+  "circleInvite": "Invited you to a circle",
+  "groupInvite": "Invited you to a group",
+  "reply": "Replied to your post"
+}

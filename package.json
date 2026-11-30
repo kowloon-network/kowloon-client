@@ -11,7 +11,8 @@
     "./feed": "./src/feed/index.js",
     "./search": "./src/search/index.js",
     "./admin": "./src/admin/index.js",
-    "./embeds": "./src/embeds/index.js"
+    "./embeds": "./src/embeds/index.js",
+    "./locales": "./src/locales/index.js"
   },
   "scripts": {
     "test": "node --test tests/*.test.js",

@@ -1,0 +1,5 @@
+{
+  "prev": "Previous",
+  "next": "Next",
+  "pageOf": "Page {{page}} of {{total}}"
+}
