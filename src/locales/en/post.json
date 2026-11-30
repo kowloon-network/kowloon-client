@@ -117,7 +117,9 @@
     "reactWithCount_other": "React, {{count}} reactions",
     "mediaViewer": "Media viewer",
     "playAudio": "Play",
-    "pauseAudio": "Pause"
+    "pauseAudio": "Pause",
+    "audioPosition": "Playback position",
+    "audioPositionValue": "{{current}} of {{total}}"
   },
   "saveReplyFailed": "Couldn't save reply.",
   "deleteReplyFailed": "Couldn't delete reply.",
