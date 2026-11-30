@@ -41,5 +41,38 @@
     "filters": "Filter notifications",
     "row": "{{summary}}. {{type}}, {{time}}",
     "rowUnread": "Unread. {{summary}}. {{type}}, {{time}}"
+  },
+  "text": {
+    "reply": "<actor>{{name}}</actor> replied to your post",
+    "react": "<actor>{{name}}</actor> reacted to your post",
+    "follow": "<actor>{{name}}</actor> followed you",
+    "new_post": "<actor>{{name}}</actor> posted",
+    "mention": "<actor>{{name}}</actor> mentioned you",
+    "join_request": "<actor>{{name}}</actor> requested to join your group",
+    "join_approved": "Your request to join the group was approved",
+    "other": "<actor>{{name}}</actor> performed an action",
+    "feedsNew": "Your feeds have new posts",
+    "groupNew": "There are new posts in \"{{group}}\"",
+    "newReport": "New report: {{reason}} -- $t(notif.objects.{{what}})",
+    "reportNoAction": "Thanks for the report — after review, no action was taken.",
+    "reportRemoved": "Thanks for the report — the item you flagged was removed.",
+    "reportBlocked": "Thanks for the report — the user was blocked.",
+    "reportWarned": "Thanks for the report -- a moderator added a content warning to it.",
+    "contentRemoved": "Your $t(notif.objects.{{what}}) was removed by a moderator.",
+    "contentRemovedReason": "Your $t(notif.objects.{{what}}) was removed by a moderator (reason: {{reason}}).",
+    "cwAdded": "A moderator added a content warning to your $t(notif.objects.{{what}}) ({{warning}}).",
+    "cwSensitive": "A moderator marked the photos in your $t(notif.objects.{{what}}) as sensitive.",
+    "cwRemoved": "A moderator removed the content warning from your $t(notif.objects.{{what}})."
+  },
+  "objects": {
+    "post": "post",
+    "reply": "reply",
+    "page": "page",
+    "bookmark": "bookmark",
+    "user": "user",
+    "group": "group",
+    "circle": "circle",
+    "react": "reaction",
+    "item": "item"
   }
 }
