@@ -112,5 +112,6 @@ export * from './utils/errors.js';
 export * from './utils/storage.js';
 export * from './utils/timeAgo.js';
 export * from './utils/notificationText.js';
+export * from './discover.js';
 
 export default KowloonClient;

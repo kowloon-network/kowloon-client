@@ -43,6 +43,7 @@ import prefs from "./en/prefs.json";
 import cw from "./en/cw.json";
 import bookmark from "./en/bookmark.json";
 import discovery from "./en/discovery.json";
+import discoverFeed from "./en/discoverFeed.json";
 import search from "./en/search.json";
 import groups from "./en/groups.json";
 import notif from "./en/notif.json";
@@ -79,6 +80,7 @@ export const en = {
   cw,
   bookmark,
   discovery,
+  discoverFeed,
   search,
   groups,
   notif,

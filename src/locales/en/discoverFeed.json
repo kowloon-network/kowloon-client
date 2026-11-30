@@ -1,0 +1,34 @@
+{
+  "title": "Discover",
+  "summary": "A shuffled mix of posts, people, circles and groups.",
+  "shuffle": "Shuffle",
+  "pickedBy": "Picked by {{server}}",
+  "kind": {
+    "group": "Group",
+    "circle": "Circle",
+    "person": "Person"
+  },
+  "postCount_one": "{{count, number}} post",
+  "postCount_other": "{{count, number}} posts",
+  "byOwner": "by {{name}}",
+  "openGroup": "Open group",
+  "requested": "Requested",
+  "joined": "Joined {{name}}",
+  "requestSent": "Request sent to {{name}}",
+  "mediaTitle": "Photos & video",
+  "empty": "Nothing to discover yet. Check back soon.",
+  "emptyPullToRefresh": "Nothing to discover yet. Pull to refresh.",
+  "loadFailed": "Couldn't load Discover.",
+  "signInToJoin": "Sign in to join",
+  "signInToAdd": "Sign in to add",
+  "a11y": {
+    "shuffle": "Shuffle Discover",
+    "openGroup": "Open group {{name}}",
+    "openCircle": "Open circle {{name}}",
+    "openProfile": "Open {{name}}'s profile",
+    "mediaRow": "Photos and video",
+    "joinGroup": "Join {{name}}",
+    "requestGroup": "Ask to join {{name}}",
+    "addPerson": "Add {{name}} to a circle"
+  }
+}
