@@ -1,0 +1,9 @@
+{
+  "allPages": "All Pages",
+  "title": "Pages",
+  "empty": "No pages have been published yet.",
+  "folders": "Folders",
+  "pages": "Pages",
+  "wordCount_one": "{{count, number}} word",
+  "wordCount_other": "{{count, number}} words"
+}

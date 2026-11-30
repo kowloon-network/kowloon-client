@@ -41,6 +41,15 @@ import settings from "./en/settings.json";
 import reacts from "./en/reacts.json";
 import prefs from "./en/prefs.json";
 import cw from "./en/cw.json";
+import bookmark from "./en/bookmark.json";
+import discovery from "./en/discovery.json";
+import search from "./en/search.json";
+import groups from "./en/groups.json";
+import notif from "./en/notif.json";
+import pages from "./en/pages.json";
+import server from "./en/server.json";
+import users from "./en/users.json";
+import pics from "./en/pics.json";
 
 export const en = {
   a11y,
@@ -66,6 +75,15 @@ export const en = {
   reacts,
   prefs,
   cw,
+  bookmark,
+  discovery,
+  search,
+  groups,
+  notif,
+  pages,
+  server,
+  users,
+  pics,
 };
 
 // Languages the apps offer. English is the only one until a translation

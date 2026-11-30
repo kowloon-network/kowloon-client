@@ -1,0 +1,19 @@
+{
+  "peoplePlaceholder": "Search for people...",
+  "goToNotFound": "Nothing found at that ID — it may not exist, or you may not have access to it.",
+  "goToFailed": "Could not look that up.",
+  "all": "All",
+  "posts": "Posts",
+  "users": "Users",
+  "groups": "Groups",
+  "pages": "Pages",
+  "bookmarks": "Bookmarks",
+  "placeholder": "Search…",
+  "goTo": "Go to",
+  "goToNotFoundShort": "Nothing found at that ID.",
+  "prompt": "Type to search",
+  "servers": "Servers",
+  "loading": "Loading…",
+  "loadMore": "Load more",
+  "noResults": "No results for “{{query}}”"
+}

@@ -1,0 +1,12 @@
+{
+  "all": "All",
+  "replies": "Replies",
+  "reacts": "Reacts",
+  "newPosts": "New Posts",
+  "joinRequests": "Join Requests",
+  "joinApproved": "Approved",
+  "title": "Notifications",
+  "unread": "unread",
+  "markAllRead": "Mark all read",
+  "empty": "No notifications."
+}

@@ -1,5 +1,13 @@
 {
   "browse": "Circles",
   "total": "circles",
-  "empty": "No circles found."
+  "empty": "No circles found.",
+  "blocked": "Blocked",
+  "muted": "Muted",
+  "mine": "My Circles",
+  "browseTab": "Browse",
+  "mineEmpty": "You haven’t created any circles yet.",
+  "blockedMuted": "Blocked & Muted",
+  "blockedMutedHint": "Manage membership and visibility",
+  "private": "This user's circles are only visible to them."
 }

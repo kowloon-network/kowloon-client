@@ -12,8 +12,8 @@
   "search": "Search",
   "follow": "Follow",
   "unfollow": "Unfollow",
-  "members": "{{count}} member",
-  "members_other": "{{count}} members",
+  "members": "{{count, number}} member",
+  "members_other": "{{count, number}} members",
   "gps": "GPS",
   "close": "Close",
   "done": "Done",
@@ -51,5 +51,9 @@
   "couldNotSave": "Couldn’t save. Try again.",
   "required": "Required",
   "clear": "Clear",
-  "menu": "Menu"
+  "menu": "Menu",
+  "saveChanges": "Save Changes",
+  "adding": "Adding…",
+  "goBack": "Go back",
+  "updated": "Updated"
 }
