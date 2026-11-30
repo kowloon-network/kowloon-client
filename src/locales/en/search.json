@@ -15,5 +15,27 @@
   "servers": "Servers",
   "loading": "Loading…",
   "loadMore": "Load more",
-  "noResults": "No results for “{{query}}”"
+  "noResults": "No results for “{{query}}”",
+  "people": "People",
+  "seeAll": "See all",
+  "server": "Server",
+  "appPlaceholder": "Search people, posts, groups... or @domain",
+  "failed": "Search failed.",
+  "hintPrimary": "Find people, posts, groups, and your bookmarks.",
+  "hintSecondary": "Type at least two letters to begin.\nType @domain to look up another server.",
+  "keepTyping": "Keep typing...",
+  "minLength": "Searches start at two letters.",
+  "noResultsTitle": "No results for \"{{query}}\".",
+  "wholeWordHint": "Try a different word. Search matches whole words for now.",
+  "noServerAt": "No Kowloon server found at {{domain}}.",
+  "objectTypes": {
+    "Post": "Post",
+    "Circle": "Circle",
+    "Group": "Group",
+    "Page": "Page"
+  },
+  "a11y": {
+    "tabs": "Search categories",
+    "openResult": "Open {{name}}"
+  }
 }

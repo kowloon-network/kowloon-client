@@ -5,5 +5,42 @@
   "addTitle": "Add to Discovery",
   "untitled": "Untitled",
   "commentary": "Commentary (optional)",
-  "commentaryPlaceholder": "Why this is worth featuring…"
+  "commentaryPlaceholder": "Why this is worth featuring…",
+  "view": "View",
+  "posts": "Posts",
+  "visit": "Visit",
+  "noPreview": "No preview.",
+  "saveFailed": "Couldn't save",
+  "sensitive": "Sensitive",
+  "loadSectionsFailed": "Failed to load Discover sections",
+  "refTypes": {
+    "Post": "Post",
+    "Circle": "Circle",
+    "Group": "Group",
+    "Bookmark": "Bookmark",
+    "Page": "Page",
+    "Server": "Server"
+  },
+  "welcomeTitle": "Welcome to Kowloon.",
+  "welcomeBody": "Explore what the server recommends below, or search for people to add to your circles.",
+  "welcomeDismiss": "Got it — dismiss",
+  "noPeople": "No people found for \"{{query}}\".",
+  "loadFailed": "Couldn't load Discover.",
+  "emptyTitle": "Nothing recommended yet.",
+  "emptyBody": "When the server curates Circles, Groups, and posts worth your time, they'll appear here.",
+  "seeAll": "See all",
+  "reactFailed": "Could not react",
+  "liked": "Liked",
+  "likeCircle": "Like this circle",
+  "circlesLoadFailed": "Could not load circles.",
+  "noPublicCircles": "No public circles yet. Be the first to create one.",
+  "a11y": {
+    "openPost": "Open post by {{name}}",
+    "playVideo": "Play video by {{name}}",
+    "playAudio": "Play audio by {{name}}",
+    "openItem": "Open {{name}}",
+    "noteLength": "{{count}} of {{max}} characters",
+    "likeCount_one": "{{count, number}} like",
+    "likeCount_other": "{{count, number}} likes"
+  }
 }

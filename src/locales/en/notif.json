@@ -8,5 +8,38 @@
   "title": "Notifications",
   "unread": "unread",
   "markAllRead": "Mark all read",
-  "empty": "No notifications."
+  "empty": "No notifications.",
+  "reactions": "Reactions",
+  "requests": "Requests",
+  "approvals": "Approvals",
+  "unreadCount_one": "{{count, number}} unread",
+  "unreadCount_other": "{{count, number}} unread",
+  "loadFailed": "Couldn't load notifications.",
+  "emptyHint": "When someone replies to or reacts to your posts, you'll see it here.",
+  "emptyType": {
+    "reply": "No reply notifications.",
+    "react": "No reaction notifications.",
+    "new_post": "No new post notifications.",
+    "join_request": "No join request notifications.",
+    "join_approved": "No join approved notifications.",
+    "moderation": "No moderation notifications."
+  },
+  "notification": "Notification",
+  "types": {
+    "reply": "Reply",
+    "react": "Reaction",
+    "new_post": "New post",
+    "join_request": "Join request",
+    "join_approved": "Join approved",
+    "moderation": "Moderation"
+  },
+  "a11y": {
+    "dismiss": "Dismiss notification",
+    "markRead": "Mark as read",
+    "unread": "Unread",
+    "incoming": "Incoming notifications",
+    "filters": "Filter notifications",
+    "row": "{{summary}}. {{type}}, {{time}}",
+    "rowUnread": "Unread. {{summary}}. {{type}}, {{time}}"
+  }
 }
