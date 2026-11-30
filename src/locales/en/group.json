@@ -44,5 +44,96 @@
   "view": "View",
   "new": "Create Group",
   "showAll_one": "All {{count}} member",
-  "showAll_other": "All {{count, number}} members"
+  "showAll_other": "All {{count, number}} members",
+  "loadFailed": "Couldn't load this group.",
+  "shareTitle": "Share group",
+  "shareMessage": "Share this group",
+  "postAsLink": "Post as a Link",
+  "shareVia": "Share via…",
+  "joinFailedTitle": "Couldn't join",
+  "requestFailedTitle": "Couldn't request to join",
+  "leaveTitle": "Leave group?",
+  "leaveBody": "You'll stop seeing posts from \"{{name}}\".",
+  "leaveFailed": "Couldn't leave",
+  "deleteTitle": "Delete group?",
+  "deleteBody": "\"{{name}}\" will be removed. This can't be undone.",
+  "deleteFailed": "Couldn't delete",
+  "viewFeed": "View Feed",
+  "request": "Request",
+  "membersWithCount": "Members ({{count, number}})",
+  "noMembers": "No members yet.",
+  "pendingLoadFailed": "Couldn't load pending requests.",
+  "approveFailed": "Couldn't approve",
+  "rejectTitle": "Reject request?",
+  "rejectBody": "{{name}} won't be added to the group.",
+  "rejectFailed": "Couldn't reject",
+  "editOwnerOnly": "You can only edit groups you own.",
+  "createFailed": "Couldn't create the group.",
+  "tapAddBanner": "Tap to add banner image",
+  "purposePlaceholder": "What's this group for?",
+  "locationOptional": "Location (optional)",
+  "visibilityTo": "To",
+  "whoCanSee": "Who can see this group",
+  "joining": "Joining",
+  "policy": "Policy",
+  "howJoin": "How people join",
+  "restrictToCircle": "Restrict to a circle",
+  "vis": {
+    "public": "Public",
+    "server": "Server",
+    "privateCircle": "Private circle",
+    "private": "Private",
+    "publicSummary": "Anyone on the network can find and join.",
+    "serverSummary": "Visible to members of {{server}}."
+  },
+  "rsvp": {
+    "open": "Open",
+    "serverOpen": "Server-open",
+    "serverApproval": "Server approval",
+    "approvalOnly": "Approval only",
+    "inviteOnly": "Invite only"
+  },
+  "rsvpSummary": {
+    "open": "Anyone who can see the group can join immediately.",
+    "serverOpen": "Server members join immediately; others need admin approval.",
+    "serverApproval": "Server members need no approval; remote users do.",
+    "approvalOnly": "Every join request needs admin approval.",
+    "inviteOnly": "No one can join without an admin's invitation."
+  },
+  "policyOption": {
+    "open": "Open — anyone can join",
+    "serverOpen": "Server members only",
+    "serverApproval": "Approval required",
+    "approvalOnly": "By invitation only",
+    "inviteOnly": "Invite only — admin adds members"
+  },
+  "policyLabel": {
+    "open": "Open — anyone can join",
+    "serverOpen": "Server members join freely",
+    "serverApproval": "Server members free, others approved",
+    "approvalOnly": "Approval required",
+    "inviteOnly": "Invite only"
+  },
+  "visOption": {
+    "public": "Public",
+    "server": "Server only",
+    "circle": "Circle: {{name}}"
+  },
+  "a11y": {
+    "postTo": "Post to {{name}}",
+    "openMember": "Open {{name}}'s profile",
+    "pickIcon": "Change icon",
+    "approve": "Approve {{name}}",
+    "reject": "Reject {{name}}"
+  },
+  "policyShort": {
+    "open": "Open",
+    "serverOpen": "Server members",
+    "serverApproval": "Approval required",
+    "approvalOnly": "By invitation",
+    "inviteOnly": "Invite only"
+  },
+  "rejectConfirm": "Reject this request? {{name}} won't be added to the group.",
+  "createdNoId": "Group created but ID not returned",
+  "rssTitle": "{{name}} — Posts"
 }

@@ -9,5 +9,13 @@
   "mineEmpty": "You haven’t created any circles yet.",
   "blockedMuted": "Blocked & Muted",
   "blockedMutedHint": "Manage membership and visibility",
-  "private": "This user's circles are only visible to them."
+  "private": "This user's circles are only visible to them.",
+  "loadFailed": "Couldn't load circles.",
+  "loadMineFailed": "Couldn't load your circles.",
+  "discoverTitle": "Discover Circles",
+  "nothingToDiscover": "No circles to discover yet.",
+  "mineEmptyLong": "No circles yet. Circles are curated lists of people whose posts you want to read. Create one, or find one under Browse to copy.",
+  "browseEmptyLong": "Nothing to browse. No public circles to discover yet. Create your own.",
+  "totalCount_one": "{{count, number}} circle",
+  "totalCount_other": "{{count, number}} circles"
 }

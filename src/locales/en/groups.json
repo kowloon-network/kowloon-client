@@ -4,5 +4,13 @@
   "mine": "My Groups",
   "browseTab": "Browse",
   "mineEmpty": "You haven’t joined any groups yet.",
-  "empty": "No groups found."
+  "empty": "No groups found.",
+  "loadFailed": "Couldn't load groups.",
+  "noneYet": "No groups yet.",
+  "noneYetHint": "Find a group under Browse, or create your own.",
+  "nothingToBrowse": "Nothing to browse.",
+  "nothingToBrowseHint": "Be the first to start one.",
+  "loadMineFailed": "Couldn't load your groups.",
+  "totalCount_one": "{{count, number}} group",
+  "totalCount_other": "{{count, number}} groups"
 }
