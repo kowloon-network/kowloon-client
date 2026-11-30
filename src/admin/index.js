@@ -480,10 +480,14 @@ export class AdminClient {
   }
 
   async getInvites(options = {}) {
-    const { page, type, redeemed, since } = options;
+    const { page, type, redeemed, since, active, limit } = options;
 
     const params = {};
     if (page) params.page = page;
+    // `active` and `limit` were dropped, so the admin Active/Inactive tabs
+    // did nothing and only 20 invites ever showed (2026-11-29 audit).
+    if (active !== undefined && active !== null) params.active = String(active);
+    if (limit) params.limit = limit;
     if (type) params.type = type;
     if (redeemed !== undefined) params.redeemed = String(redeemed);
     if (since) params.since = since;
