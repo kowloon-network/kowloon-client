@@ -2,12 +2,30 @@
   "feed": "Feeds",
   "circles": "Circles",
   "groups": "Groups",
+  "bookmarks": "Bookmarks",
   "search": "Search",
   "discover": "Discover",
+  "servers": "Servers",
   "notifications": "Notifications",
+  "notifyShort": "Notify",
   "profile": "Profile & Settings",
+  "myProfile": "Profile",
+  "viewProfile": "View Profile",
+  "myCircles": "My Circles",
+  "admin": "Admin",
+  "serverAdmin": "Server Admin",
+  "settings": "Settings",
   "logout": "Log out",
   "signIn": "Sign in",
   "register": "Register",
-  "pages": "Pages"
+  "pages": "Pages",
+  "switchAccount": "Switch",
+  "addAccount": "Add account",
+  "footer": {
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "rules": "Rules",
+    "poweredBy": "Powered by Kowloon"
+  },
+  "pageError": "Something went wrong on this page."
 }

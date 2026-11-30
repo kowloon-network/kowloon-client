@@ -3,5 +3,15 @@
   "popularCircles": "Popular Circles",
   "activeGroups": "Active Groups",
   "pages": "Pages",
-  "bookmarks": "Bookmarks"
+  "bookmarks": "Bookmarks",
+  "discover": "Discover",
+  "circles": "Circles",
+  "groups": "Groups",
+  "moreCircles": "More Circles…",
+  "moreGroups": "More Groups…",
+  "searchServer": "Search this server…",
+  "memberCount_one": "{{count, number}} member",
+  "memberCount_other": "{{count, number}} members",
+  "ownerAndMembers_one": "{{owner}} · {{count, number}} member",
+  "ownerAndMembers_other": "{{owner}} · {{count, number}} members"
 }

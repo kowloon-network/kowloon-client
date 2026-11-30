@@ -2,10 +2,20 @@
   "skipToContent": "Skip to content",
   "openMenu": "Open menu",
   "closeMenu": "Close menu",
+  "openSidebar": "Open sidebar",
+  "closeSidebar": "Close sidebar",
+  "sidebar": "Sidebar",
+  "primary": "Primary",
   "notifications": "Notifications",
   "userMenu": "User menu",
   "closeSelf": "Close",
+  "dismiss": "Dismiss",
   "gps": "Detect location via GPS",
-  "notificationCount": "{{count}} unread notification",
-  "notificationCount_other": "{{count}} unread notifications"
+  "notificationCount_one": "{{count}} unread notification",
+  "notificationCount_other": "{{count}} unread notifications",
+  "clearSearch": "Clear search",
+  "expand": "Show items under {{name}}",
+  "collapse": "Hide items under {{name}}",
+  "openProfile": "Open {{name}}'s profile",
+  "searchServer": "Search this server"
 }
