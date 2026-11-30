@@ -5,5 +5,16 @@
   "folders": "Folders",
   "pages": "Pages",
   "wordCount_one": "{{count, number}} word",
-  "wordCount_other": "{{count, number}} words"
+  "wordCount_other": "{{count, number}} words",
+  "page": "Page",
+  "folder": "Folder",
+  "loadFailed": "Couldn't load this page.",
+  "updatedAgo": "Updated · {{time}}",
+  "shareHeading": "Share Page",
+  "shareAsPost": "Share as a Post",
+  "shareToApps": "Share to Other Apps",
+  "rssFeed": "RSS Feed",
+  "a11y": {
+    "share": "Share page"
+  }
 }

@@ -1,4 +1,5 @@
 {
   "title": "Members",
-  "empty": "No members found."
+  "empty": "No members found.",
+  "postsFeedTitle": "{{name}} — Posts"
 }
