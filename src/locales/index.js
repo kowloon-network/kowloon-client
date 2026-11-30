@@ -96,6 +96,12 @@ export const LANGUAGES = [{ code: "en", name: "English" }];
 
 export const DEFAULT_LANGUAGE = "en";
 
+// Languages written right to left. When the interface is in one of these the
+// whole layout mirrors (web: <html dir="rtl">).
+export const RTL_LANGUAGES = ["ar", "he", "fa", "ur", "ps", "sd", "ug", "yi", "dv", "ckb"];
+export const isRtlLanguage = (code) =>
+  RTL_LANGUAGES.includes(String(code || "").toLowerCase().split("-")[0]);
+
 // i18next resources object: { en: { translation: {...} } }
 export const resources = Object.fromEntries(
   [["en", en]].map(([code, catalog]) => [code, { translation: catalog }])
