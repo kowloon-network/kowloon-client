@@ -1,0 +1,77 @@
+{
+  "groups": {
+    "general": {
+      "label": "General"
+    },
+    "composing": {
+      "label": "Composing"
+    },
+    "feed": {
+      "label": "Feed"
+    },
+    "contentWarnings": {
+      "label": "Content warnings",
+      "hint": "For posts with each warning: show them, warn first, or hide them."
+    },
+    "notifications": {
+      "label": "Notifications"
+    }
+  },
+  "items": {
+    "defaultHomeScreen": {
+      "label": "Home screen",
+      "hint": "Which screen opens when you launch the app."
+    },
+    "defaultPostType": {
+      "label": "Default post type",
+      "hint": "Which type the composer opens to."
+    },
+    "defaultTo": {
+      "label": "Default audience",
+      "hint": "Who can see a new post unless you change it."
+    },
+    "defaultcanReply": {
+      "label": "Who can reply by default"
+    },
+    "defaultcanReact": {
+      "label": "Who can react by default"
+    },
+    "defaultPostView": {
+      "label": "Post types shown in your feed",
+      "hint": "The default filter for your timeline (matches the feed filter bar)."
+    },
+    "showSensitiveMedia": {
+      "label": "Show sensitive photos without blurring"
+    },
+    "notifications_reply": {
+      "label": "Replies to your posts"
+    },
+    "notifications_react": {
+      "label": "Reactions to your posts"
+    },
+    "notifications_mention": {
+      "label": "Mentions",
+      "hint": "When someone tags @you in a post or reply."
+    },
+    "notifications_new_post": {
+      "label": "New posts in your feeds",
+      "hint": "A gentle nudge, at most once every 12 hours."
+    },
+    "notifications_join_request": {
+      "label": "Group join requests",
+      "hint": "For groups you moderate."
+    },
+    "notifications_join_approved": {
+      "label": "Your join request approved"
+    },
+    "notifications_toasts": {
+      "label": "In-app toast popups"
+    }
+  },
+  "homeScreen": {
+    "discover": "Discover",
+    "feed": "Feed",
+    "search": "Search",
+    "admin": "Admin"
+  }
+}

@@ -43,10 +43,17 @@ export function hasContentWarning(post) {
 }
 
 // "Spoilers, Violence: Severance S2" -- what the warning bar says.
-export function contentWarningLabel(post) {
+// Category name in the reader's language. `t` is i18next's t; without it
+// (or for an unknown key) the English above is used.
+export function contentWarningCategoryLabel(key, t) {
+  const en = LABEL[key] || key;
+  return t && LABEL[key] ? t(`cw.categories.${key}`, { defaultValue: en }) : en;
+}
+
+export function contentWarningLabel(post, t) {
   if (!hasContentWarning(post)) return '';
   const cw = post.contentWarning;
-  const cats = (cw.categories || []).map((k) => LABEL[k] || k).join(', ');
+  const cats = (cw.categories || []).map((k) => contentWarningCategoryLabel(k, t)).join(', ');
   if (cats && cw.note) return `${cats}: ${cw.note}`;
   return cats || cw.note;
 }
@@ -57,6 +64,7 @@ export function contentWarningLabel(post) {
  * @param {Object} [opts]
  * @param {Object} [opts.prefs] - the reader's user.prefs
  * @param {string} [opts.viewerId] - the reader's id (their own posts are never hidden)
+ * @param {Function} [opts.t] - i18next's t, for the labels in the reader's language
  * @returns {{
  *   mode: 'show'|'warn'|'hide',  // show the post / show the warning bar, tap to open / one collapsed line
  *   hasWarning: boolean,
@@ -66,11 +74,11 @@ export function contentWarningLabel(post) {
  *   byModerator: boolean,         // a moderator added the warning
  * }}
  */
-export function getContentWarningDecision(post, { prefs, viewerId } = {}) {
+export function getContentWarningDecision(post, { prefs, viewerId, t } = {}) {
   const hasWarning = hasContentWarning(post);
   const own = !!viewerId && post?.actorId === viewerId;
   const showSensitive = prefs?.showSensitiveMedia === true;
-  const label = contentWarningLabel(post);
+  const label = contentWarningLabel(post, t);
   const byModerator = !!post?.contentWarning?.addedBy;
   const blurMedia = !own && post?.sensitive === true && !showSensitive;
 
@@ -87,8 +95,13 @@ export function getContentWarningDecision(post, { prefs, viewerId } = {}) {
     const c = RANK[choices[k]] !== undefined ? choices[k] : 'warn';
     if (RANK[c] > RANK[mode]) mode = c;
   }
-  const hiddenCats = cats.filter((k) => choices[k] === 'hide').map((k) => (LABEL[k] || k).toLowerCase());
-  const hiddenLabel = mode === 'hide' ? `Post hidden (${hiddenCats.join(', ')})` : '';
+  const hiddenCats = cats
+    .filter((k) => choices[k] === 'hide')
+    .map((k) => contentWarningCategoryLabel(k, t).toLocaleLowerCase())
+    .join(', ');
+  const hiddenEn = `Post hidden (${hiddenCats})`;
+  const hiddenLabel =
+    mode !== 'hide' ? '' : t ? t('cw.postHidden', { categories: hiddenCats, defaultValue: hiddenEn }) : hiddenEn;
 
   return { mode, hasWarning, label, hiddenLabel, blurMedia, byModerator };
 }

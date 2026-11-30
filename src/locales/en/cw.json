@@ -1,0 +1,23 @@
+{
+  "categories": {
+    "spoilers": "Spoilers",
+    "violence": "Violence",
+    "sexual": "Sexual content",
+    "death": "Death or grief",
+    "selfharm": "Self-harm",
+    "abuse": "Abuse",
+    "medical": "Medical",
+    "flashing": "Flashing images",
+    "drugs": "Drugs and alcohol",
+    "eating": "Eating and weight",
+    "bigotry": "Bigotry or slurs",
+    "animals": "Animal harm",
+    "phobias": "Phobias"
+  },
+  "choices": {
+    "show": "Show",
+    "warn": "Warn",
+    "hide": "Hide"
+  },
+  "postHidden": "Post hidden ({{categories}})"
+}

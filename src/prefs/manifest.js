@@ -195,6 +195,34 @@ export const PREFS = [
   //   gets added here, defaulting to "Automatic", when i18n + a 2nd language ship.
 ];
 
+// Translated text for the settings screen. The English above stays as the
+// fallback; the phrasebook keys are derived from the entry, so this file stays
+// pure data. `t` is i18next's t (pass null to get the English).
+//   prefGroupText(t, group, "label" | "hint")
+//   prefText(t, entry, "label" | "hint")
+//   prefOptionLabel(t, entry, option)
+const tr = (t, key, fallback) =>
+  t && fallback != null ? t(key, { defaultValue: fallback }) : fallback;
+
+export function prefGroupText(t, group, field = "label") {
+  return tr(t, `prefs.groups.${group.key}.${field}`, group[field]);
+}
+
+export function prefText(t, entry, field = "label") {
+  if (entry.key.startsWith("contentWarnings.") && field === "label") {
+    return tr(t, `cw.categories.${entry.key.slice(16)}`, entry[field]);
+  }
+  return tr(t, `prefs.items.${entry.key.replace(/\./g, "_")}.${field}`, entry[field]);
+}
+
+export function prefOptionLabel(t, entry, option) {
+  let key;
+  if (entry.key === "defaultHomeScreen") key = `prefs.homeScreen.${option.value}`;
+  else if (entry.key === "defaultPostType" || entry.key === "defaultPostView") key = `postTypes.${option.value}`;
+  else if (entry.key.startsWith("contentWarnings.")) key = `cw.choices.${option.value}`;
+  return key ? tr(t, key, option.label) : option.label;
+}
+
 // Read a possibly-dot-pathed pref value off a prefs object, falling back to the
 // manifest default.
 export function getPrefValue(prefs, entry) {

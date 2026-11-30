@@ -39,6 +39,8 @@ import dev from "./en/dev.json";
 import profile from "./en/profile.json";
 import settings from "./en/settings.json";
 import reacts from "./en/reacts.json";
+import prefs from "./en/prefs.json";
+import cw from "./en/cw.json";
 
 export const en = {
   a11y,
@@ -62,6 +64,8 @@ export const en = {
   profile,
   settings,
   reacts,
+  prefs,
+  cw,
 };
 
 // Languages the apps offer. English is the only one until a translation
