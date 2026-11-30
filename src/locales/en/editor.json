@@ -4,5 +4,18 @@
   "underline": "Underline",
   "link": "Link",
   "unlink": "Unlink",
-  "blockquote": "Blockquote"
+  "blockquote": "Blockquote",
+  "undo": "Undo",
+  "redo": "Redo",
+  "strike": "Strikethrough",
+  "heading1": "Heading 1",
+  "heading2": "Heading 2",
+  "heading3": "Heading 3",
+  "bulletList": "Bullet list",
+  "orderedList": "Numbered list",
+  "codeBlock": "Code block",
+  "code": "Code",
+  "enterUrl": "Enter URL",
+  "urlPlaceholder": "https://",
+  "setLink": "Set"
 }

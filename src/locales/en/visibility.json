@@ -3,7 +3,8 @@
   "Server": "Server",
   "public": {
     "label": "Public",
-    "tooltip": "Public — anyone, on any server, can see this post."
+    "tooltip": "Public — anyone, on any server, can see this post.",
+    "summary": "Anyone, anywhere on the network."
   },
   "server": {
     "label": "Server",
@@ -12,5 +13,21 @@
   "audience": {
     "label": "Circle",
     "tooltip": "Circle — only people in the addressed circle can see this post."
+  },
+  "community": {
+    "label": "Community",
+    "summary": "Members of {{server}}."
+  },
+  "thisServer": "this server",
+  "onlyMe": {
+    "label": "Only Me",
+    "summary": "Only you can see this."
+  },
+  "yourCircles": "Your circles",
+  "yourGroups": "Your groups",
+  "to": "To",
+  "postAudience": "Post audience",
+  "a11y": {
+    "audience": "{{label}}: {{value}}"
   }
 }
