@@ -572,6 +572,88 @@ export class ActivitiesClient {
     return await this._post({ type: 'Remove', to: groupId, object: userId });
   }
 
+  // ---- Group moderation ----
+  // All four go through the server's Add/Remove handlers, which hand every
+  // group-circle change to one rules table (server
+  // methods/groups/moderation.js). GET /groups/:id/members tells the viewer
+  // which of these they may use on each member (`member.actions`).
+
+  /**
+   * Remove (kick) a member from a group. Owner/admins: moderators and
+   * members; moderators: plain members. The person isn't notified.
+   * @param {Object} options
+   * @param {string} options.groupId
+   * @param {string} options.userId
+   * @returns {Promise<Object>}
+   */
+  async removeGroupMember(options) {
+    const { groupId, userId } = options;
+    if (!groupId) throw new ValidationError('groupId is required');
+    if (!userId) throw new ValidationError('userId is required');
+
+    return await this._post({ type: 'Remove', to: groupId, object: userId });
+  }
+
+  /**
+   * Set a member's role in a group: 'admin', 'moderator', or 'member'
+   * (removes any role). Owner/admins only; anyone may step DOWN themselves.
+   * The member is notified when promoted.
+   * @param {Object} options
+   * @param {string} options.groupId
+   * @param {string} options.userId
+   * @param {'admin'|'moderator'|'member'} options.role
+   * @returns {Promise<Object>}
+   */
+  async setGroupRole(options) {
+    const { groupId, userId, role } = options;
+    if (!groupId) throw new ValidationError('groupId is required');
+    if (!userId) throw new ValidationError('userId is required');
+    if (role === 'admin' || role === 'moderator') {
+      return await this._post({
+        type: 'Add',
+        to: groupId,
+        target: role === 'admin' ? 'admins' : 'moderators',
+        object: userId,
+      });
+    }
+    if (role === 'member') {
+      return await this._post({ type: 'Remove', to: groupId, target: 'admins', object: userId });
+    }
+    throw new ValidationError("role must be 'admin', 'moderator' or 'member'");
+  }
+
+  /**
+   * Block someone from a group: takes them out (membership, roles, pending
+   * request) and refuses their future Join requests. They aren't notified.
+   * @param {Object} options
+   * @param {string} options.groupId
+   * @param {string} options.userId
+   * @returns {Promise<Object>}
+   */
+  async blockFromGroup(options) {
+    const { groupId, userId } = options;
+    if (!groupId) throw new ValidationError('groupId is required');
+    if (!userId) throw new ValidationError('userId is required');
+
+    return await this._post({ type: 'Add', to: groupId, target: 'blocked', object: userId });
+  }
+
+  /**
+   * Unblock someone from a group (they can ask to join again; they aren't
+   * added back).
+   * @param {Object} options
+   * @param {string} options.groupId
+   * @param {string} options.userId
+   * @returns {Promise<Object>}
+   */
+  async unblockFromGroup(options) {
+    const { groupId, userId } = options;
+    if (!groupId) throw new ValidationError('groupId is required');
+    if (!userId) throw new ValidationError('userId is required');
+
+    return await this._post({ type: 'Remove', to: groupId, target: 'blocked', object: userId });
+  }
+
   // ---- Bookmarks ----
 
   /**

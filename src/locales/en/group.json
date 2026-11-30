@@ -32,7 +32,7 @@
   "members": "Members",
   "owner": "Owner",
   "showFewer": "Show less",
-  "pendingForbidden": "Only group admins can see pending requests.",
+  "pendingForbidden": "Only the group's owner, admins and moderators can see pending requests.",
   "backToGroup": "Back to group",
   "pendingRequests": "Pending Requests",
   "noPending": "No pending requests.",
@@ -124,7 +124,10 @@
     "openMember": "Open {{name}}'s profile",
     "pickIcon": "Change icon",
     "approve": "Approve {{name}}",
-    "reject": "Reject {{name}}"
+    "reject": "Reject {{name}}",
+    "memberActions": "Manage {{name}}",
+    "openMemberWithRole": "Open {{name}}'s profile, {{role}}",
+    "unblock": "Unblock {{name}}"
   },
   "policyShort": {
     "open": "Open",
@@ -135,5 +138,44 @@
   },
   "rejectConfirm": "Reject this request? {{name}} won't be added to the group.",
   "createdNoId": "Group created but ID not returned",
-  "rssTitle": "{{name}} — Posts"
+  "rssTitle": "{{name}} — Posts",
+  "role": {
+    "owner": "Owner",
+    "admin": "Admin",
+    "moderator": "Moderator",
+    "member": "Member"
+  },
+  "mod": {
+    "menuTitle": "Manage {{name}}",
+    "makeAdmin": "Make admin",
+    "makeModerator": "Make moderator",
+    "makeMember": "Remove role",
+    "stepDown": "Step down",
+    "remove": "Remove from group",
+    "block": "Block from group",
+    "unblock": "Unblock",
+    "removeTitle": "Remove {{name}}?",
+    "removeBody": "They'll be taken out of the group. They won't be told.",
+    "blockTitle": "Block {{name}} from this group?",
+    "blockBody": "They'll be taken out of the group and can't ask to join again unless they're unblocked. They won't be told.",
+    "stepDownTitle": "Step down?",
+    "stepDownBody": "You'll give up your role in this group. Only an admin can give it back.",
+    "failed": "That didn't work",
+    "blocked": "Blocked",
+    "blockedTitle": "Blocked from this group",
+    "noBlocked": "Nobody is blocked.",
+    "noBlockedHint": "People blocked from the group show up here. Unblocking lets them ask to join again.",
+    "blockedForbidden": "Only the group's owner, admins and moderators can see who's blocked.",
+    "blockedLoadFailed": "Couldn't load the blocked list.",
+    "unblockFailed": "Couldn't unblock",
+    "done": {
+      "makeAdmin": "{{name}} is now an admin",
+      "makeModerator": "{{name}} is now a moderator",
+      "makeMember": "{{name}} no longer has a role",
+      "stepDown": "You've stepped down",
+      "remove": "{{name}} was removed from the group",
+      "block": "{{name}} was blocked from the group",
+      "unblock": "{{name}} was unblocked"
+    }
+  }
 }

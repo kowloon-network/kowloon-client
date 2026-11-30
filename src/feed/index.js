@@ -385,6 +385,30 @@ export class FeedClient {
   }
 
   /**
+   * Pending join requests for a group (owner, admins and moderators only).
+   * @param {Object} options
+   * @param {string} options.groupId
+   * @returns {Promise<{pending: Array, totalItems: number}>}
+   */
+  async getGroupPending(options) {
+    const { groupId } = options;
+    if (!groupId) throw new ValidationError('groupId is required');
+    return await this.http.get(`/groups/${encodeURIComponent(groupId)}/pending`);
+  }
+
+  /**
+   * People blocked from a group (owner, admins and moderators only).
+   * @param {Object} options
+   * @param {string} options.groupId
+   * @returns {Promise<{blocked: Array, totalItems: number}>}
+   */
+  async getGroupBlocked(options) {
+    const { groupId } = options;
+    if (!groupId) throw new ValidationError('groupId is required');
+    return await this.http.get(`/groups/${encodeURIComponent(groupId)}/blocked`);
+  }
+
+  /**
    * Get members of a circle (owner-only)
    * @param {Object} options
    * @param {string} options.circleId

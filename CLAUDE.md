@@ -59,11 +59,19 @@ client.search         // SearchClient
 
 All write operations go through `POST /outbox`.
 
-Methods: createPost, updatePost, deletePost, createReply, react, follow, unfollow, createActivity, createCircle, updateCircle, deleteCircle, addToCircle, removeFromCircle, createGroup, updateGroup, deleteGroup, joinGroup, leaveGroup, approveJoinRequest, rejectJoinRequest, createBookmark, updateBookmark, deleteBookmark, createPage, updatePage, deletePage, updateProfile, block, unblock, mute, unmute, flag, upload (delegates to FilesClient)
+Methods: createPost, updatePost, deletePost, createReply, react, follow, unfollow, createActivity, createCircle, updateCircle, deleteCircle, addToCircle, removeFromCircle, createGroup, updateGroup, deleteGroup, joinGroup, leaveGroup, approveJoinRequest, rejectJoinRequest, removeGroupMember, setGroupRole, blockFromGroup, unblockFromGroup, createBookmark, updateBookmark, deleteBookmark, createPage, updatePage, deletePage, updateProfile, block, unblock, mute, unmute, flag, upload (delegates to FilesClient)
 
 There is no `deleteReact()` — the server has no way to receive an "undo a reaction" request by ID (`Undo` requires the full original activity, not a target ID). To clear a reaction, call `react({ postId, emoji: '' })` — an empty/omitted emoji clears the existing reaction (see React's set/clear behavior below).
 
 `rejectJoinRequest({ groupId, userId })` sends `{ type: 'Remove', to: groupId, object: userId }` — there is no dedicated "Reject" activity type. The server's `Remove` handler already falls back to the group's Pending circle when the target isn't found in Members, which is exactly what rejecting a pending request means. This mirrors `approveJoinRequest`'s `Add`-based pattern.
+
+**Group moderation** (2026-11-30). One rules table on the server (`server/methods/groups/moderation.js`, default deny) gates every change to a group's circles; these are thin Add/Remove wrappers, with `target` naming the group circle by role:
+- `removeGroupMember({ groupId, userId })` -> `{ type: 'Remove', to: groupId, object: userId }` (kick; same activity as `rejectJoinRequest`, the server tells them apart by whether the person is pending)
+- `setGroupRole({ groupId, userId, role })` -> role `'admin'|'moderator'`: `{ type: 'Add', to: groupId, target: 'admins'|'moderators', object }`; role `'member'`: `{ type: 'Remove', to: groupId, target: 'admins', object }`. Roles are exclusive below the owner; promotion notifies the member.
+- `blockFromGroup({ groupId, userId })` -> `{ type: 'Add', to: groupId, target: 'blocked', object }` (removes them from members/roles/pending; Join refused)
+- `unblockFromGroup({ groupId, userId })` -> `{ type: 'Remove', to: groupId, target: 'blocked', object }`
+
+Don't re-implement the rules in a UI: `feeds.getGroupMembers()` returns each member's `role` (`owner|admin|moderator|member`) and, when signed in, `actions` -- the subset of `makeAdmin, makeModerator, makeMember, remove, block` the viewer may use on them -- plus `viewerRole` and `viewerCanReview` (may see pending/blocked lists). `feeds.getGroupPending({ groupId })` / `feeds.getGroupBlocked({ groupId })` read those lists (owner, admins, moderators).
 
 ### Read Operations (FeedClient)
 
@@ -71,7 +79,7 @@ All read operations are GET requests.
 
 Content feeds: getServerPosts, getServerPages, getCirclePosts, getGroupPosts, getUserPosts
 Single objects: getPost, getGroup, getUser, getBookmark, getPage, getCircle
-Collections: getGroupMembers, getCircleMembers, getUserCircles, getUserBookmarks, getReplies, getReacts
+Collections: getGroupMembers, getGroupPending, getGroupBlocked, getCircleMembers, getUserCircles, getUserBookmarks, getReplies, getReacts
 Files: getFile (metadata at `/files/:id/meta`)
 
 ### Files (FilesClient)
