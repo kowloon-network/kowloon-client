@@ -201,7 +201,16 @@
     "badPassword": "At least 8 characters.",
     "passwordHint": "Leave blank and a strong one is generated for you.",
     "createUser": "Create user",
-    "couldNotCreate": "Could not create user"
+    "couldNotCreate": "Could not create user",
+    "createdApp": "User created",
+    "readyApp": "{{name}} is ready to use.",
+    "copyPassword": "Copy password",
+    "passwordCopied": "Password copied",
+    "passwordOnceApp": "Shown once, and never recoverable — copy it now and give it to them. They can change it in Settings.",
+    "createAnother": "Create another",
+    "couldNotCreateApp": "Couldn't create the user.",
+    "usernameHintApp": "Becomes their handle and can't be changed later.",
+    "badUsernameApp": "2–32 characters, lowercase letters, numbers or underscores only."
   },
   "invites": {
     "title": "Invites",
