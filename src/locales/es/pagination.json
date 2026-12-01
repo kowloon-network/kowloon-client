@@ -1,0 +1,7 @@
+{
+  "prev": "Anterior",
+  "next": "Siguiente",
+  "pageOf": "Página {{page}} de {{total}}",
+  "prevShort": "Ant.",
+  "pageSlash": "{{page}} / {{total}}"
+}

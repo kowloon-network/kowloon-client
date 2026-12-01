@@ -1,0 +1,17 @@
+{
+  "browse": "Grupos",
+  "total": "grupos",
+  "mine": "Mis grupos",
+  "browseTab": "Explorar",
+  "mineEmpty": "Aún no te has unido a ningún grupo.",
+  "empty": "No se encontraron grupos.",
+  "loadFailed": "No se pudieron cargar los grupos.",
+  "noneYet": "Aún no hay grupos.",
+  "noneYetHint": "Busca un grupo en Explorar, o crea el tuyo.",
+  "nothingToBrowse": "Nada que explorar.",
+  "nothingToBrowseHint": "Sé la primera persona en crear uno.",
+  "loadMineFailed": "No se pudieron cargar tus grupos.",
+  "totalCount_one": "{{count, number}} grupo",
+  "totalCount_many": "{{count, number}} grupos",
+  "totalCount_other": "{{count, number}} grupos"
+}

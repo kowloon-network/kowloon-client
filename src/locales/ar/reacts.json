@@ -1,0 +1,23 @@
+{
+  "title": "التفاعلات",
+  "empty": "لا توجد تفاعلات بعد.",
+  "loadFailed": "تعذّر تحميل التفاعلات.",
+  "failed": "فشل التفاعل.",
+  "summary_zero": "{{emojis}}: لا تفاعلات",
+  "summary_one": "{{emojis}}: تفاعل واحد",
+  "summary_two": "{{emojis}}: تفاعلان",
+  "summary_few": "{{emojis}}: {{count}} تفاعلات",
+  "summary_many": "{{emojis}}: {{count}} تفاعلًا",
+  "summary_other": "{{emojis}}: {{count}} تفاعل",
+  "emojiCount_zero": "{{emoji}}: لا تفاعلات",
+  "emojiCount_one": "{{emoji}}: تفاعل واحد",
+  "emojiCount_two": "{{emoji}}: تفاعلان",
+  "emojiCount_few": "{{emoji}}: {{count}} تفاعلات",
+  "emojiCount_many": "{{emoji}}: {{count}} تفاعلًا",
+  "emojiCount_other": "{{emoji}}: {{count}} تفاعل",
+  "a11y": {
+    "showWho": "يعرض من تفاعل",
+    "reactor": "تفاعل {{name}} بـ{{emoji}}",
+    "longPressHint": "اضغط مطولًا لاختيار تفاعل"
+  }
+}

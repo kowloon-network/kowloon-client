@@ -1,0 +1,19 @@
+{
+  "popularPosts": "Publicaciones populares",
+  "popularCircles": "Círculos populares",
+  "activeGroups": "Grupos activos",
+  "pages": "Páginas",
+  "bookmarks": "Marcadores",
+  "discover": "Descubrir",
+  "circles": "Círculos",
+  "groups": "Grupos",
+  "moreCircles": "Más círculos…",
+  "moreGroups": "Más grupos…",
+  "searchServer": "Buscar en este servidor…",
+  "memberCount_one": "{{count, number}} miembro",
+  "memberCount_many": "{{count, number}} miembros",
+  "memberCount_other": "{{count, number}} miembros",
+  "ownerAndMembers_one": "{{owner}} · {{count, number}} miembro",
+  "ownerAndMembers_many": "{{owner}} · {{count, number}} miembros",
+  "ownerAndMembers_other": "{{owner}} · {{count, number}} miembros"
+}

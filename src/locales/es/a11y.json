@@ -1,0 +1,22 @@
+{
+  "skipToContent": "Saltar al contenido",
+  "openMenu": "Abrir menú",
+  "closeMenu": "Cerrar menú",
+  "openSidebar": "Abrir barra lateral",
+  "closeSidebar": "Cerrar barra lateral",
+  "sidebar": "Barra lateral",
+  "primary": "Principal",
+  "notifications": "Notificaciones",
+  "userMenu": "Menú de usuario",
+  "closeSelf": "Cerrar",
+  "dismiss": "Descartar",
+  "gps": "Detectar ubicación por GPS",
+  "notificationCount_one": "{{count}} notificación sin leer",
+  "notificationCount_many": "{{count}} notificaciones sin leer",
+  "notificationCount_other": "{{count}} notificaciones sin leer",
+  "clearSearch": "Borrar búsqueda",
+  "expand": "Mostrar elementos de {{name}}",
+  "collapse": "Ocultar elementos de {{name}}",
+  "openProfile": "Abrir el perfil de {{name}}",
+  "searchServer": "Buscar en este servidor"
+}

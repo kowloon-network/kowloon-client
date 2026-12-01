@@ -1,0 +1,36 @@
+{
+  "openPhoto": "Abrir foto",
+  "sensitive": "Sensible -- toca para mostrar",
+  "composerPrompt": "Añade una foto…",
+  "empty": "Aún no hay fotos.",
+  "photoCount_one": "{{count, number}} foto",
+  "photoCount_many": "{{count, number}} fotos",
+  "photoCount_other": "{{count, number}} fotos",
+  "viewer": {
+    "options": "Opciones de imagen",
+    "closeViewer": "Cerrar el visor de imágenes",
+    "saveToPhotos": "Guardar en Fotos",
+    "shareAsPost": "Compartir como publicación multimedia",
+    "permissionTitle": "Se necesita permiso",
+    "permissionBody": "Permite que Kowloon añada fotos para guardar imágenes.",
+    "savedBody": "Imagen guardada en tus fotos.",
+    "saveFailed": "No se pudo guardar",
+    "shareFailed": "No se pudo compartir",
+    "unavailable": "No disponible",
+    "sharingUnavailable": "Compartir no está disponible en este dispositivo.",
+    "noImage": "No hay ninguna imagen seleccionada"
+  },
+  "audio": {
+    "alreadyPlaying": "Ya se está reproduciendo algo",
+    "playNow": "Reproducir ahora",
+    "addToQueue": "Añadir a la cola",
+    "showPlayer": "Mostrar reproductor de audio",
+    "hidePlayer": "Ocultar reproductor de audio",
+    "stop": "Detener y cerrar el reproductor",
+    "rewind": "Retroceder {{seconds}} segundos",
+    "forward": "Avanzar {{seconds}} segundos",
+    "previous": "Pista anterior",
+    "next": "Pista siguiente",
+    "titleWithPosition": "{{title}}, pista {{index, number}} de {{total, number}}"
+  }
+}

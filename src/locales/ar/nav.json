@@ -1,0 +1,31 @@
+{
+  "feed": "الخلاصات",
+  "circles": "الدوائر",
+  "groups": "المجموعات",
+  "bookmarks": "الإشارات المرجعية",
+  "search": "بحث",
+  "discover": "استكشف",
+  "servers": "الخوادم",
+  "notifications": "الإشعارات",
+  "notifyShort": "الإشعارات",
+  "profile": "الملف الشخصي والإعدادات",
+  "myProfile": "الملف الشخصي",
+  "viewProfile": "عرض الملف الشخصي",
+  "myCircles": "دوائري",
+  "admin": "الإدارة",
+  "serverAdmin": "إدارة الخادم",
+  "settings": "الإعدادات",
+  "logout": "تسجيل الخروج",
+  "signIn": "تسجيل الدخول",
+  "register": "إنشاء حساب",
+  "pages": "الصفحات",
+  "switchAccount": "تبديل",
+  "addAccount": "إضافة حساب",
+  "footer": {
+    "terms": "الشروط",
+    "privacy": "الخصوصية",
+    "rules": "القواعد",
+    "poweredBy": "يعمل بواسطة Kowloon"
+  },
+  "pageError": "حدث خطأ ما في هذه الصفحة."
+}

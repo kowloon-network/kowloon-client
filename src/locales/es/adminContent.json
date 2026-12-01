@@ -1,0 +1,416 @@
+{
+  "active": "Activos",
+  "deleted": "Eliminados",
+  "new": "Nuevo",
+  "restore": "Restaurar",
+  "untitled": "Sin título",
+  "view": "Ver",
+  "openLink": "Abrir enlace",
+  "addToDiscovery": "Añadir a Descubrir",
+  "noAccess": "No tienes acceso de administrador en este servidor.",
+  "accessDenied": "Acceso denegado",
+  "actionFailed": "No ha funcionado",
+  "couldNotRestore": "No se pudo restaurar",
+  "couldNotDelete": "No se pudo eliminar",
+  "tryAgain": "Inténtalo de nuevo.",
+  "couldNotSaveChanges": "No se pudieron guardar los cambios.",
+  "orderFailed": "No se pudo guardar el nuevo orden",
+  "orderFailedMessage": "No se pudo guardar el nuevo orden.",
+  "restorableLater": "Podrás restaurarlo más tarde desde la pestaña Eliminados.",
+  "metaServer": "{{meta}} · servidor",
+  "total": "{{count, number}} en total",
+  "savingDots": "Guardando...",
+  "serverOnly": "Solo el servidor",
+  "folder": "Carpeta",
+  "noneTopLevel": "Ninguna (nivel superior)",
+  "noneTopLevelSelect": "-- Ninguna (nivel superior) --",
+  "noneTopLevelPage": "-- Ninguna (nivel superior) --",
+  "uploadImage": "Subir imagen",
+  "removeImage": "Quitar imagen",
+  "uploadIcon": "Subir icono",
+  "removeIcon": "Quitar icono",
+  "featuredImage": "Imagen destacada",
+  "featuredAlt": "Destacada",
+  "iconAlt": "Icono",
+  "dragToReorder": "Arrastra para reordenar",
+  "inParent": "En {{name}}",
+  "col": {
+    "id": "ID",
+    "type": "Tipo",
+    "titleContent": "Título / Contenido",
+    "author": "Autor",
+    "date": "Fecha",
+    "visibility": "Visibilidad",
+    "name": "Nombre",
+    "creator": "Creador",
+    "members": "Miembros",
+    "created": "Creado",
+    "status": "Estado",
+    "title": "Título",
+    "slug": "Slug",
+    "preview": "Vista previa",
+    "scheme": "Esquema",
+    "actions": "Acciones"
+  },
+  "field": {
+    "name": "Nombre",
+    "nameRequired": "Nombre *",
+    "title": "Título",
+    "titleRequired": "Título *",
+    "description": "Descripción",
+    "summary": "Resumen",
+    "summaryOptional": "Resumen (opcional)",
+    "visibility": "Visibilidad",
+    "type": "Tipo",
+    "tags": "Etiquetas",
+    "content": "Contenido",
+    "icon": "Icono",
+    "slug": "Slug",
+    "url": "URL",
+    "urlRequired": "URL *",
+    "urlFetching": "URL  ·  obteniendo vista previa…",
+    "fetchingPreview": "obteniendo vista previa...",
+    "joining": "Cómo unirse",
+    "joinPolicy": "Política de acceso",
+    "policy": "Política",
+    "howPeopleJoin": "Cómo se une la gente",
+    "parentPage": "Página superior",
+    "id": "ID",
+    "idRequired": "ID *",
+    "colorScheme": "Esquema de color",
+    "startFrom": "Empezar desde",
+    "placeInFolder": "Colocar en carpeta"
+  },
+  "placeholder": {
+    "groupName": "Nombre del grupo",
+    "circleName": "Nombre del círculo",
+    "groupFor": "¿Para qué es este grupo?",
+    "circleFor": "¿Para qué es este círculo?",
+    "bookmarkTitle": "Título del marcador",
+    "optionalSummary": "Resumen breve opcional",
+    "postTitle": "Título de la publicación",
+    "pageTitle": "Título de la página",
+    "pageSlug": "slug-de-la-pagina",
+    "shortDescription": "Una descripción breve",
+    "tags": "separadas, por, comas",
+    "url": "https://…",
+    "urlDots": "https://...",
+    "autoSlug": "generado automáticamente",
+    "themeName": "Nombre del tema",
+    "optional": "Opcional",
+    "themeId": "mi-tema",
+    "color": "#hex u oklch(…)",
+    "colorDots": "#hex u oklch(...)"
+  },
+  "batch": {
+    "selected": "{{count, number}} seleccionados",
+    "softDeleteTitle": "Eliminar (recuperable)",
+    "hardDelete": "Eliminar definitivamente",
+    "hardDeleteTitle": "Eliminar para siempre — no se puede deshacer",
+    "clearSelection": "Borrar selección"
+  },
+  "a11y": {
+    "changeIcon": "Cambiar icono",
+    "changeImage": "Cambiar imagen",
+    "selectAll": "Seleccionar todo",
+    "selectItem": "Seleccionar {{name}}",
+    "pickColorFor": "Elige un color para {{name}}",
+    "colorValue": "Valor de {{name}}",
+    "pickColor": "Elige un color",
+    "openItem": "Abrir {{name}}",
+    "restoreItem": "Restaurar {{name}}",
+    "deleteItem": "Eliminar {{name}}",
+    "editItem": "Editar {{name}}",
+    "viewItem": "Ver {{name}}",
+    "addItemToDiscovery": "Añadir {{name}} a Descubrir",
+    "setDefaultFor": "Establecer como predeterminado: {{name}}",
+    "isDefault": "Predeterminado: {{name}}"
+  },
+  "posts": {
+    "title": "Publicaciones",
+    "newPost": "Nueva publicación",
+    "editPost": "Editar publicación",
+    "empty": "Aún no hay publicaciones.",
+    "emptyDeleted": "No hay publicaciones eliminadas.",
+    "emptyHint": "Toca Nuevo para crear tu primera publicación.",
+    "emptyTable": "No se encontraron publicaciones",
+    "couldNotLoad": "No se pudieron cargar las publicaciones.",
+    "couldNotLoadOne": "No se pudo cargar esta publicación.",
+    "couldNotCreate": "No se pudo crear la publicación.",
+    "confirmDelete": "¿Eliminar la publicación?",
+    "notFound": "Publicación no encontrada.",
+    "onlyServer": "Aquí solo se pueden editar las publicaciones creadas por este servidor.",
+    "saveFailed": "No se pudo guardar la publicación",
+    "create": "Crear publicación",
+    "softDelete_one": "¿Eliminar {{count, number}} publicación (recuperable)?",
+    "softDelete_many": "¿Eliminar {{count, number}} publicaciones (recuperable)?",
+    "softDelete_other": "¿Eliminar {{count, number}} publicaciones (recuperable)?",
+    "hardDelete_one": "¿Eliminar definitivamente {{count, number}} publicación? No se puede deshacer.",
+    "hardDelete_many": "¿Eliminar definitivamente {{count, number}} publicaciones? No se puede deshacer.",
+    "hardDelete_other": "¿Eliminar definitivamente {{count, number}} publicaciones? No se puede deshacer."
+  },
+  "groups": {
+    "title": "Grupos",
+    "newGroup": "Nuevo grupo",
+    "editGroup": "Editar grupo",
+    "empty": "Aún no hay grupos.",
+    "emptyDeleted": "No hay grupos eliminados.",
+    "emptyHint": "Toca Nuevo para crear tu primer grupo.",
+    "emptyTable": "No se encontraron grupos",
+    "couldNotLoad": "No se pudieron cargar los grupos.",
+    "couldNotLoadOne": "No se pudo cargar este grupo.",
+    "couldNotCreate": "No se pudo crear el grupo.",
+    "notFound": "Grupo no encontrado.",
+    "onlyServer": "Aquí solo se pueden editar los grupos creados por este servidor.",
+    "saveFailed": "No se pudo guardar el grupo",
+    "create": "Crear grupo",
+    "confirmDelete": "¿Eliminar el grupo?",
+    "softDelete_one": "¿Eliminar {{count, number}} grupo (recuperable)?",
+    "softDelete_many": "¿Eliminar {{count, number}} grupos (recuperable)?",
+    "softDelete_other": "¿Eliminar {{count, number}} grupos (recuperable)?",
+    "hardDelete_one": "¿Eliminar definitivamente {{count, number}} grupo? No se puede deshacer.",
+    "hardDelete_many": "¿Eliminar definitivamente {{count, number}} grupos? No se puede deshacer.",
+    "hardDelete_other": "¿Eliminar definitivamente {{count, number}} grupos? No se puede deshacer."
+  },
+  "circles": {
+    "title": "Círculos",
+    "newCircle": "Nuevo círculo",
+    "editCircle": "Editar círculo",
+    "empty": "Aún no hay círculos.",
+    "emptyDeleted": "No hay círculos eliminados.",
+    "emptyHint": "Toca Nuevo para crear tu primer círculo.",
+    "emptyTable": "No se encontraron círculos",
+    "couldNotLoad": "No se pudieron cargar los círculos.",
+    "couldNotLoadOne": "No se pudo cargar este círculo.",
+    "couldNotCreate": "No se pudo crear el círculo.",
+    "notFound": "Círculo no encontrado.",
+    "onlyServer": "Aquí solo se pueden editar los círculos creados por este servidor.",
+    "onlyServerDelete": "Aquí solo se pueden eliminar los círculos creados por este servidor.",
+    "saveFailed": "No se pudo guardar el círculo",
+    "create": "Crear círculo",
+    "confirmDelete": "¿Eliminar el círculo?",
+    "membersLink_one": "{{count, number}} miembro. <link>Añade o quita miembros</link> en la página del círculo.",
+    "membersLink_many": "{{count, number}} miembros. <link>Añade o quita miembros</link> en la página del círculo.",
+    "membersLink_other": "{{count, number}} miembros. <link>Añade o quita miembros</link> en la página del círculo.",
+    "softDelete_one": "¿Eliminar {{count, number}} círculo (recuperable)?",
+    "softDelete_many": "¿Eliminar {{count, number}} círculos (recuperable)?",
+    "softDelete_other": "¿Eliminar {{count, number}} círculos (recuperable)?",
+    "hardDelete_one": "¿Eliminar definitivamente {{count, number}} círculo? No se puede deshacer.",
+    "hardDelete_many": "¿Eliminar definitivamente {{count, number}} círculos? No se puede deshacer.",
+    "hardDelete_other": "¿Eliminar definitivamente {{count, number}} círculos? No se puede deshacer."
+  },
+  "bookmarks": {
+    "title": "Marcadores",
+    "newBookmark": "Nuevo marcador",
+    "editBookmark": "Editar marcador",
+    "empty": "Aún no hay marcadores.",
+    "emptyDeleted": "No hay marcadores eliminados.",
+    "emptyHint": "Toca Nuevo para crear tu primer marcador.",
+    "emptyTable": "No se encontraron marcadores",
+    "couldNotLoad": "No se pudieron cargar los marcadores.",
+    "couldNotLoadOne": "No se pudo cargar este marcador.",
+    "couldNotCreate": "No se pudo crear el marcador.",
+    "notFound": "Marcador no encontrado.",
+    "onlyServer": "Aquí solo se pueden editar los marcadores creados por este servidor.",
+    "saveFailed": "No se pudo guardar el marcador",
+    "create": "Crear marcador",
+    "createFolder": "Crear carpeta",
+    "confirmDelete": "¿Eliminar el marcador?",
+    "dragHint": "Arrastra el asa para cambiar el orden en que aparecen los marcadores.",
+    "typeBookmark": "Marcador",
+    "typeBookmarkLink": "Marcador (enlace)",
+    "softDelete_one": "¿Eliminar {{count, number}} marcador (recuperable)?",
+    "softDelete_many": "¿Eliminar {{count, number}} marcadores (recuperable)?",
+    "softDelete_other": "¿Eliminar {{count, number}} marcadores (recuperable)?",
+    "hardDelete_one": "¿Eliminar definitivamente {{count, number}} marcador? No se puede deshacer.",
+    "hardDelete_many": "¿Eliminar definitivamente {{count, number}} marcadores? No se puede deshacer.",
+    "hardDelete_other": "¿Eliminar definitivamente {{count, number}} marcadores? No se puede deshacer."
+  },
+  "pages": {
+    "title": "Páginas",
+    "newPage": "Nueva página",
+    "editPage": "Editar página",
+    "emptyApp": "Aún no hay páginas. Toca Nuevo para crear tu primera página.",
+    "emptyDeleted": "No hay páginas eliminadas.",
+    "emptyTable": "No se encontraron páginas",
+    "couldNotLoad": "No se pudieron cargar las páginas.",
+    "couldNotLoadOne": "No se pudo cargar esta página.",
+    "couldNotCreate": "No se pudo crear la página.",
+    "notFound": "Página no encontrada.",
+    "saveFailed": "No se pudo guardar la página",
+    "create": "Crear página",
+    "confirmDelete": "¿Eliminar la página?",
+    "dragHint": "Arrastra el asa para cambiar el orden en que aparecen las páginas.",
+    "typePage": "Página",
+    "folderOption": "[Carpeta] {{title}}",
+    "softDelete_one": "¿Eliminar {{count, number}} página (recuperable)?",
+    "softDelete_many": "¿Eliminar {{count, number}} páginas (recuperable)?",
+    "softDelete_other": "¿Eliminar {{count, number}} páginas (recuperable)?",
+    "hardDelete_one": "¿Eliminar definitivamente {{count, number}} página? No se puede deshacer.",
+    "hardDelete_many": "¿Eliminar definitivamente {{count, number}} páginas? No se puede deshacer.",
+    "hardDelete_other": "¿Eliminar definitivamente {{count, number}} páginas? No se puede deshacer."
+  },
+  "themes": {
+    "title": "Temas",
+    "newTheme": "Nuevo tema",
+    "editTheme": "Editar tema",
+    "empty": "Aún no hay temas.",
+    "emptyTable": "No se encontraron temas",
+    "couldNotLoad": "No se pudieron cargar los temas.",
+    "couldNotLoadOne": "No se pudo cargar este tema.",
+    "couldNotCreate": "No se pudo crear el tema.",
+    "couldNotSetDefault": "No se pudo establecer como predeterminado",
+    "notFound": "Tema no encontrado.",
+    "saveFailed": "No se pudo guardar",
+    "create": "Crear tema",
+    "confirmDelete": "¿Eliminar el tema?",
+    "confirmDeleteThis": "¿Eliminar este tema?",
+    "permanentlyRemoved": "«{{name}}» se eliminará para siempre.",
+    "builtIn": "Integrado",
+    "builtInNoEdit": "Los temas integrados no se pueden editar.",
+    "default": "Predeterminado",
+    "setDefault": "Establecer como predeterminado",
+    "auto": "AUTO",
+    "system": "sistema",
+    "footnote": "Los temas controlan el aspecto de tu comunidad en la web y, por defecto, para los usuarios nuevos, pero quienes usan la app pueden elegir su propio tema.",
+    "lightTheme": "Tema claro",
+    "darkTheme": "Tema oscuro",
+    "presetHint": "Rellena todos los colores de abajo como punto de partida — después puedes cambiar cualquiera.",
+    "presetHintWeb": "Rellena todos los colores de abajo como punto de partida -- después puedes cambiar cualquiera.",
+    "uiColors": "Colores de la interfaz",
+    "postTypeColors": "Colores por tipo de publicación",
+    "postTypeColorsHint": "El color de acento que aparece junto a cada tipo de publicación en el feed.",
+    "useColor": "Usar color",
+    "scheme": {
+      "light": "Claro",
+      "dark": "Oscuro",
+      "system": "Sistema"
+    },
+    "group": {
+      "base": "Fondos y texto",
+      "primary": "Color primario",
+      "secondary": "Color secundario",
+      "accent": "Color de acento",
+      "neutral": "Superficie oscura",
+      "status": "Colores de estado"
+    },
+    "token": {
+      "base100": {
+        "label": "Fondo de página",
+        "hint": "El fondo principal detrás de todo el contenido"
+      },
+      "base200": {
+        "label": "Fondo de tarjeta",
+        "hint": "Tarjetas, paneles y estados al pasar el cursor"
+      },
+      "base300": {
+        "label": "Bordes y divisores",
+        "hint": "Líneas entre secciones y alrededor de cuadros"
+      },
+      "baseContent": {
+        "label": "Texto principal",
+        "hint": "El color de texto predeterminado"
+      },
+      "primary": {
+        "label": "Color primario",
+        "hint": "Botones, enlaces y resaltados"
+      },
+      "primaryContent": {
+        "label": "Texto sobre primario",
+        "hint": "Texto e iconos sobre el color primario"
+      },
+      "secondary": {
+        "label": "Color secundario",
+        "hint": "Barra lateral y botones secundarios"
+      },
+      "secondaryContent": {
+        "label": "Texto sobre secundario",
+        "hint": "Texto e iconos sobre el color secundario"
+      },
+      "accent": {
+        "label": "Color de acento",
+        "hint": "Resaltados adicionales y toques decorativos"
+      },
+      "accentContent": {
+        "label": "Texto sobre acento",
+        "hint": "Texto e iconos sobre el color de acento"
+      },
+      "neutral": {
+        "label": "Superficie oscura",
+        "hint": "Menús y paneles oscuros"
+      },
+      "neutralContent": {
+        "label": "Texto sobre superficie oscura",
+        "hint": "Texto e iconos sobre paneles oscuros"
+      },
+      "info": {
+        "label": "Color de información",
+        "hint": "Mensajes informativos"
+      },
+      "infoContent": {
+        "label": "Texto sobre información",
+        "hint": ""
+      },
+      "success": {
+        "label": "Color de éxito",
+        "hint": "Confirmaciones y acciones correctas"
+      },
+      "successContent": {
+        "label": "Texto sobre éxito",
+        "hint": ""
+      },
+      "warning": {
+        "label": "Color de advertencia",
+        "hint": "Advertencias y mensajes de precaución"
+      },
+      "warningContent": {
+        "label": "Texto sobre advertencia",
+        "hint": ""
+      },
+      "error": {
+        "label": "Color de error",
+        "hint": "Errores y acciones destructivas"
+      },
+      "errorContent": {
+        "label": "Texto sobre error",
+        "hint": ""
+      }
+    },
+    "postColor": {
+      "note": "Publicaciones de nota",
+      "article": "Publicaciones de artículo",
+      "media": "Publicaciones multimedia",
+      "link": "Publicaciones de enlace",
+      "event": "Publicaciones de evento"
+    }
+  },
+  "rsvp": {
+    "open": {
+      "label": "Abierto",
+      "summary": "Cualquiera que pueda ver el grupo puede unirse al instante."
+    },
+    "serverOpen": {
+      "label": "Abierto al servidor",
+      "summary": "Los miembros de este servidor se unen al instante; las personas de otros servidores necesitan aprobación."
+    },
+    "serverApproval": {
+      "label": "Aprobación del servidor",
+      "summary": "Solo pueden unirse los miembros de este servidor, y cada solicitud necesita aprobación."
+    },
+    "approvalOnly": {
+      "label": "Solo con aprobación",
+      "summary": "Cada solicitud para unirse necesita aprobación."
+    },
+    "inviteOnly": {
+      "label": "Solo por invitación",
+      "summary": "Nadie puede pedir unirse; los administradores añaden a los miembros."
+    }
+  },
+  "rsvpSelect": {
+    "open": "Abierto",
+    "serverOpen": "Servidor -- abierto",
+    "serverApproval": "Servidor -- aprobación",
+    "approvalOnly": "Solo con aprobación",
+    "inviteOnly": "Solo por invitación"
+  }
+}

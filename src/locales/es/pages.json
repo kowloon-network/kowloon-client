@@ -1,0 +1,21 @@
+{
+  "allPages": "Todas las páginas",
+  "title": "Páginas",
+  "empty": "Aún no se ha publicado ninguna página.",
+  "folders": "Carpetas",
+  "pages": "Páginas",
+  "wordCount_one": "{{count, number}} palabra",
+  "wordCount_many": "{{count, number}} palabras",
+  "wordCount_other": "{{count, number}} palabras",
+  "page": "Página",
+  "folder": "Carpeta",
+  "loadFailed": "No se pudo cargar esta página.",
+  "updatedAgo": "Actualizada · {{time}}",
+  "shareHeading": "Compartir página",
+  "shareAsPost": "Compartir como publicación",
+  "shareToApps": "Compartir en otras apps",
+  "rssFeed": "Feed RSS",
+  "a11y": {
+    "share": "Compartir página"
+  }
+}

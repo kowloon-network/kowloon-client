@@ -1,0 +1,38 @@
+{
+  "title": "استكشف",
+  "summary": "مزيج عشوائي من المنشورات والأشخاص والدوائر والمجموعات.",
+  "shuffle": "خلط",
+  "pickedBy": "من اختيار {{server}}",
+  "kind": {
+    "group": "مجموعة",
+    "circle": "دائرة",
+    "person": "شخص"
+  },
+  "postCount_zero": "لا منشورات",
+  "postCount_one": "منشور واحد",
+  "postCount_two": "منشوران",
+  "postCount_few": "{{count, number}} منشورات",
+  "postCount_many": "{{count, number}} منشورًا",
+  "postCount_other": "{{count, number}} منشور",
+  "byOwner": "بواسطة {{name}}",
+  "openGroup": "افتح المجموعة",
+  "requested": "تم الطلب",
+  "joined": "انضممت إلى {{name}}",
+  "requestSent": "تم إرسال الطلب إلى {{name}}",
+  "mediaTitle": "صور وفيديو",
+  "empty": "لا شيء لاستكشافه بعد. عُد قريبًا.",
+  "emptyPullToRefresh": "لا شيء لاستكشافه بعد. اسحب للأسفل للتحديث.",
+  "loadFailed": "تعذّر تحميل «استكشف».",
+  "signInToJoin": "سجّل الدخول للانضمام",
+  "signInToAdd": "سجّل الدخول للإضافة",
+  "a11y": {
+    "shuffle": "اخلط «استكشف»",
+    "openGroup": "افتح المجموعة {{name}}",
+    "openCircle": "افتح الدائرة {{name}}",
+    "openProfile": "افتح الملف الشخصي لـ{{name}}",
+    "mediaRow": "صور وفيديو",
+    "joinGroup": "انضم إلى {{name}}",
+    "requestGroup": "اطلب الانضمام إلى {{name}}",
+    "addPerson": "أضف {{name}} إلى دائرة"
+  }
+}

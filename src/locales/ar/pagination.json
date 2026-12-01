@@ -1,0 +1,7 @@
+{
+  "prev": "السابق",
+  "next": "التالي",
+  "pageOf": "الصفحة {{page}} من {{total}}",
+  "prevShort": "السابق",
+  "pageSlash": "{{page}} / {{total}}"
+}

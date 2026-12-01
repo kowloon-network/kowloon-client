@@ -1,0 +1,22 @@
+{
+  "browse": "Círculos",
+  "total": "círculos",
+  "empty": "No se encontraron círculos.",
+  "blocked": "Bloqueados",
+  "muted": "Silenciados",
+  "mine": "Mis círculos",
+  "browseTab": "Explorar",
+  "mineEmpty": "Aún no has creado ningún círculo.",
+  "blockedMuted": "Bloqueados y silenciados",
+  "blockedMutedHint": "Gestiona la pertenencia y la visibilidad",
+  "private": "Los círculos de esta persona solo los ve ella.",
+  "loadFailed": "No se pudieron cargar los círculos.",
+  "loadMineFailed": "No se pudieron cargar tus círculos.",
+  "discoverTitle": "Descubrir círculos",
+  "nothingToDiscover": "Aún no hay círculos que descubrir.",
+  "mineEmptyLong": "Aún no hay círculos. Los círculos son listas seleccionadas de personas cuyas publicaciones quieres leer. Crea uno, o busca uno en Explorar para copiarlo.",
+  "browseEmptyLong": "Nada que explorar. Aún no hay círculos públicos que descubrir. Crea el tuyo.",
+  "totalCount_one": "{{count, number}} círculo",
+  "totalCount_many": "{{count, number}} círculos",
+  "totalCount_other": "{{count, number}} círculos"
+}

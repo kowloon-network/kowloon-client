@@ -1,0 +1,21 @@
+{
+  "bold": "Negrita",
+  "italic": "Cursiva",
+  "underline": "Subrayado",
+  "link": "Enlace",
+  "unlink": "Quitar enlace",
+  "blockquote": "Cita",
+  "undo": "Deshacer",
+  "redo": "Rehacer",
+  "strike": "Tachado",
+  "heading1": "Título 1",
+  "heading2": "Título 2",
+  "heading3": "Título 3",
+  "bulletList": "Lista con viñetas",
+  "orderedList": "Lista numerada",
+  "codeBlock": "Bloque de código",
+  "code": "Código",
+  "enterUrl": "Introduce la URL",
+  "urlPlaceholder": "https://",
+  "setLink": "Aplicar"
+}

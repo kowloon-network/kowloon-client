@@ -1,0 +1,23 @@
+{
+  "categories": {
+    "spoilers": "Spoilers",
+    "violence": "Violencia",
+    "sexual": "Contenido sexual",
+    "death": "Muerte o duelo",
+    "selfharm": "Autolesiones",
+    "abuse": "Abuso",
+    "medical": "Temas médicos",
+    "flashing": "Imágenes con destellos",
+    "drugs": "Drogas y alcohol",
+    "eating": "Alimentación y peso",
+    "bigotry": "Intolerancia o insultos",
+    "animals": "Daño a animales",
+    "phobias": "Fobias"
+  },
+  "choices": {
+    "show": "Mostrar",
+    "warn": "Avisar",
+    "hide": "Ocultar"
+  },
+  "postHidden": "Publicación oculta ({{categories}})"
+}

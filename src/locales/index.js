@@ -7,8 +7,14 @@
 //
 // Layout: locales/<lang>/<area>.json, one file per area. Adding an area means
 // adding its file and one import line below. Adding a language means copying
-// the en/ folder, translating the values (never the keys), and registering it
-// in LANGUAGES.
+// the en/ folder, translating the values (never the keys), adding a
+// <lang>/index.js, listing it in languages.json and in LOADERS below.
+//
+// Turning a language ON is one change: add its code to "enabled" in
+// languages.json. The server reads the same file (server/methods/i18n), so
+// apps, push text and emails switch together. Spanish (es) and Arabic (ar)
+// are machine-drafted and dormant until then (GLOSSARY.md;
+// scripts/check-locales.js checks them against English).
 //
 // Conventions (see CONVENTIONS.md next to this file):
 //  - Keys are camelCase and describe the job, not the words ("post.delete",
@@ -53,6 +59,8 @@ import users from "./en/users.json";
 import pics from "./en/pics.json";
 import admin from "./en/admin.json";
 import adminContent from "./en/adminContent.json";
+import email from "./en/email.json";
+import languageList from "./languages.json";
 
 export const en = {
   a11y,
@@ -90,11 +98,29 @@ export const en = {
   pics,
   admin,
   adminContent,
+  email,
 };
 
-// Languages the apps offer. English is the only one until a translation
-// exists; the code paths all work for more.
-export const LANGUAGES = [{ code: "en", name: "English" }];
+// Catalogs other than English load on demand (loadLanguage below), so the
+// web bundle carries only English plus the one language in use -- and
+// nothing at all for a dormant draft.
+const LOADERS = {
+  es: () => import("./es/index.js").then((m) => m.es),
+  ar: () => import("./ar/index.js").then((m) => m.ar),
+};
+const CATALOGS = { en, ...LOADERS };
+
+// Every language with a catalog, enabled or not: { code, name, englishName,
+// draft? }. `name` is the language's own name ("Español", "العربية").
+export const ALL_LANGUAGES = languageList.languages.filter((l) => CATALOGS[l.code]);
+
+// Codes switched on in languages.json. English is always on.
+export const ENABLED_LANGUAGES = [
+  ...new Set(["en", ...languageList.enabled.filter((c) => CATALOGS[c])]),
+];
+
+// Languages the apps offer (the enabled ones), in languages.json order.
+export const LANGUAGES = ALL_LANGUAGES.filter((l) => ENABLED_LANGUAGES.includes(l.code));
 
 export const DEFAULT_LANGUAGE = "en";
 
@@ -104,10 +130,55 @@ export const RTL_LANGUAGES = ["ar", "he", "fa", "ur", "ps", "sd", "ug", "yi", "d
 export const isRtlLanguage = (code) =>
   RTL_LANGUAGES.includes(String(code || "").toLowerCase().split("-")[0]);
 
-// i18next resources object: { en: { translation: {...} } }
-export const resources = Object.fromEntries(
-  [["en", en]].map(([code, catalog]) => [code, { translation: catalog }])
-);
+// i18next resources object: { en: { translation: {...} } }. Other enabled
+// languages are added by loadLanguage().
+export const resources = { en: { translation: en } };
+
+// Make sure an enabled language's catalog is in `i18n` (an i18next
+// instance) before switching to it. Resolves true when it's there; false
+// for English (always there), unknown or dormant languages.
+export async function loadLanguage(i18n, code) {
+  const c = String(code || "").toLowerCase().split("-")[0];
+  if (!c || c === "en" || !ENABLED_LANGUAGES.includes(c) || !LOADERS[c]) return false;
+  if (!i18n.hasResourceBundle(c, "translation")) {
+    i18n.addResourceBundle(c, "translation", await LOADERS[c](), true, true);
+  }
+  return true;
+}
+
+// Switch `i18n` to `code`, loading its catalog first. Unknown or dormant
+// codes switch to English. Resolves to the code in use.
+export async function switchLanguage(i18n, code) {
+  const c = String(code || "").toLowerCase().split("-")[0];
+  const target = ENABLED_LANGUAGES.includes(c) ? c : DEFAULT_LANGUAGE;
+  const fresh = target !== DEFAULT_LANGUAGE && !i18n.hasResourceBundle(target, "translation");
+  await loadLanguage(i18n, target);
+  // A freshly added catalog needs a languageChanged event to re-render, even
+  // when i18next already had this language selected (falling back to English).
+  if (fresh || i18n.language !== target) await i18n.changeLanguage(target);
+  return target;
+}
+
+// A saved prefs.lang ("" = Automatic) -> the enabled language code to use,
+// or null for "follow the device / browser".
+export function chosenLanguage(pref) {
+  const code = String(pref || "").toLowerCase().split("-")[0];
+  return code && ENABLED_LANGUAGES.includes(code) ? code : null;
+}
+
+// Options for the language preference (manifest type "language"):
+// "Automatic" (value "") then each enabled language in its own name, with
+// `lang` set so screen readers pronounce it right. null when only one
+// language is enabled -- the apps hide the picker then. `t` is i18next's t
+// (null for English).
+export function languagePickerOptions(t) {
+  if (LANGUAGES.length < 2) return null;
+  const automatic = t ? t("prefs.lang.automatic", { defaultValue: "Automatic" }) : "Automatic";
+  return [
+    { value: "", label: automatic },
+    ...LANGUAGES.map((l) => ({ value: l.code, label: l.name, lang: l.code })),
+  ];
+}
 
 // Options both apps pass to i18next.init(), so they behave the same.
 export const i18nOptions = {

@@ -1,0 +1,41 @@
+{
+  "peoplePlaceholder": "Buscar personas...",
+  "goToNotFound": "No se encontró nada con ese ID — puede que no exista o que no tengas acceso.",
+  "goToFailed": "No se pudo consultar.",
+  "all": "Todo",
+  "posts": "Publicaciones",
+  "users": "Usuarios",
+  "groups": "Grupos",
+  "pages": "Páginas",
+  "bookmarks": "Marcadores",
+  "placeholder": "Buscar…",
+  "goTo": "Ir a",
+  "goToNotFoundShort": "No se encontró nada con ese ID.",
+  "prompt": "Escribe para buscar",
+  "servers": "Servidores",
+  "loading": "Cargando…",
+  "loadMore": "Cargar más",
+  "noResults": "No hay resultados para “{{query}}”",
+  "people": "Personas",
+  "seeAll": "Ver todo",
+  "server": "Servidor",
+  "appPlaceholder": "Busca personas, publicaciones, grupos... o @dominio",
+  "failed": "La búsqueda falló.",
+  "hintPrimary": "Encuentra personas, publicaciones, grupos y tus marcadores.",
+  "hintSecondary": "Escribe al menos dos letras para empezar.\nEscribe @dominio para consultar otro servidor.",
+  "keepTyping": "Sigue escribiendo...",
+  "minLength": "Las búsquedas empiezan a partir de dos letras.",
+  "noResultsTitle": "No hay resultados para \"{{query}}\".",
+  "wholeWordHint": "Prueba con otra palabra. Por ahora la búsqueda solo encuentra palabras completas.",
+  "noServerAt": "No se encontró ningún servidor Kowloon en {{domain}}.",
+  "objectTypes": {
+    "Post": "Publicación",
+    "Circle": "Círculo",
+    "Group": "Grupo",
+    "Page": "Página"
+  },
+  "a11y": {
+    "tabs": "Categorías de búsqueda",
+    "openResult": "Abrir {{name}}"
+  }
+}

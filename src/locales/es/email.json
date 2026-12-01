@@ -1,0 +1,54 @@
+{
+  "footer": "Este correo lo envió {{site}} ({{domain}}). Si no lo esperabas, puedes ignorarlo.",
+  "copyLink": "O copia este enlace:",
+  "invite": {
+    "subject": "Te han invitado a {{site}}",
+    "intro": "Te han invitado a unirte a <strong>{{site}}</strong>, una red social federada.",
+    "body": "Pulsa el botón de abajo para crear tu cuenta. Esta invitación es solo para <code>{{email}}</code>.",
+    "button": "Aceptar invitación"
+  },
+  "verify": {
+    "subject": "Verifica tu dirección de correo para {{site}}",
+    "intro": "¡Gracias por registrarte en <strong>{{site}}</strong>!",
+    "body": "Pulsa el botón de abajo para verificar tu dirección de correo. Este enlace caduca en 24 horas.",
+    "button": "Verificar dirección de correo",
+    "ignore": "Si no creaste una cuenta, puedes ignorar este correo."
+  },
+  "reset": {
+    "subject": "Restablece tu contraseña de {{site}}",
+    "intro": "Recibimos una solicitud para restablecer tu contraseña en <strong>{{site}}</strong>.",
+    "body": "Pulsa el botón de abajo para elegir una contraseña nueva. Este enlace caduca en 1 hora.",
+    "button": "Restablecer contraseña",
+    "ignore": "Si no pediste restablecer tu contraseña, puedes ignorar este correo."
+  },
+  "exportReady": {
+    "subject": "Tus datos de {{site}} están listos para descargar",
+    "intro": "La copia de tus datos de <strong>{{site}}</strong> está lista.",
+    "body_one": "Inicia sesión y descárgala desde tu página de ajustes. Se queda ahí {{count}} día y después se elimina.",
+    "body_many": "Inicia sesión y descárgala desde tu página de ajustes. Se queda ahí {{count}} días y después se elimina.",
+    "body_other": "Inicia sesión y descárgala desde tu página de ajustes. Se queda ahí {{count}} días y después se elimina.",
+    "button": "Abrir ajustes",
+    "warning": "Si no lo pediste, puede que alguien tenga tu contraseña: cámbiala desde esa misma página."
+  },
+  "backupReady": {
+    "subject": "Tu copia de seguridad de {{site}} está lista",
+    "database": "Tu copia de seguridad de la base de datos de <strong>{{site}}</strong> está lista.",
+    "databaseSize": "Tu copia de seguridad de la base de datos de <strong>{{site}}</strong> está lista ({{size}}).",
+    "full": "Tu copia de seguridad completa de <strong>{{site}}</strong> (base de datos y archivos subidos) está lista.",
+    "fullSize": "Tu copia de seguridad completa de <strong>{{site}}</strong> (base de datos y archivos subidos) está lista ({{size}}).",
+    "where": "Descárgala desde <strong>Ajustes &rarr; Mantenimiento</strong> con una sesión de administrador.",
+    "button": "Abrir Mantenimiento",
+    "keepCopy": "La copia se queda en el servidor hasta que la elimines allí. Guarda también una copia en otro lugar: una copia en la misma máquina no sirve de nada si se pierde la máquina."
+  },
+  "backupFailed": {
+    "subject": "Falló la copia de seguridad de {{site}}",
+    "database": "Falló una copia de seguridad de la base de datos de <strong>{{site}}</strong>.",
+    "full": "Falló una copia de seguridad completa de <strong>{{site}}</strong>.",
+    "scheduledDatabase": "Falló una copia de seguridad programada de la base de datos de <strong>{{site}}</strong>.",
+    "scheduledFull": "Falló una copia de seguridad completa programada de <strong>{{site}}</strong>.",
+    "error": "El error fue:",
+    "retryScheduled": "El servidor lo volverá a intentar dentro de una hora. Si sigue fallando, comprueba que haya suficiente espacio libre en el disco o pregunta a quien administre el servidor.",
+    "retry": "Puedes volver a intentarlo desde Ajustes &rarr; Mantenimiento.",
+    "button": "Abrir Mantenimiento"
+  }
+}

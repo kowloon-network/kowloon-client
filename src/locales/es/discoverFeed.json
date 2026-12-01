@@ -1,0 +1,35 @@
+{
+  "title": "Descubrir",
+  "summary": "Una mezcla aleatoria de publicaciones, personas, círculos y grupos.",
+  "shuffle": "Mezclar",
+  "pickedBy": "Elegido por {{server}}",
+  "kind": {
+    "group": "Grupo",
+    "circle": "Círculo",
+    "person": "Persona"
+  },
+  "postCount_one": "{{count, number}} publicación",
+  "postCount_many": "{{count, number}} publicaciones",
+  "postCount_other": "{{count, number}} publicaciones",
+  "byOwner": "de {{name}}",
+  "openGroup": "Abrir grupo",
+  "requested": "Solicitado",
+  "joined": "Te uniste a {{name}}",
+  "requestSent": "Solicitud enviada a {{name}}",
+  "mediaTitle": "Fotos y vídeo",
+  "empty": "Aún no hay nada que descubrir. Vuelve pronto.",
+  "emptyPullToRefresh": "Aún no hay nada que descubrir. Desliza hacia abajo para actualizar.",
+  "loadFailed": "No se pudo cargar Descubrir.",
+  "signInToJoin": "Inicia sesión para unirte",
+  "signInToAdd": "Inicia sesión para añadir",
+  "a11y": {
+    "shuffle": "Mezclar Descubrir",
+    "openGroup": "Abrir el grupo {{name}}",
+    "openCircle": "Abrir el círculo {{name}}",
+    "openProfile": "Abrir el perfil de {{name}}",
+    "mediaRow": "Fotos y vídeo",
+    "joinGroup": "Unirse a {{name}}",
+    "requestGroup": "Pedir unirse a {{name}}",
+    "addPerson": "Añadir a {{name}} a un círculo"
+  }
+}

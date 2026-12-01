@@ -1,0 +1,20 @@
+{
+  "browse": "المجموعات",
+  "total": "مجموعات",
+  "mine": "مجموعاتي",
+  "browseTab": "تصفّح",
+  "mineEmpty": "لم تنضم إلى أي مجموعات بعد.",
+  "empty": "لم يُعثر على مجموعات.",
+  "loadFailed": "تعذّر تحميل المجموعات.",
+  "noneYet": "لا توجد مجموعات بعد.",
+  "noneYetHint": "ابحث عن مجموعة في «تصفّح»، أو أنشئ مجموعتك الخاصة.",
+  "nothingToBrowse": "لا شيء للتصفح.",
+  "nothingToBrowseHint": "كن أول من ينشئ واحدة.",
+  "loadMineFailed": "تعذّر تحميل مجموعاتك.",
+  "totalCount_zero": "لا مجموعات",
+  "totalCount_one": "مجموعة واحدة",
+  "totalCount_two": "مجموعتان",
+  "totalCount_few": "{{count, number}} مجموعات",
+  "totalCount_many": "{{count, number}} مجموعةً",
+  "totalCount_other": "{{count, number}} مجموعة"
+}

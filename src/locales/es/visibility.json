@@ -1,0 +1,33 @@
+{
+  "Public": "Público",
+  "Server": "Servidor",
+  "public": {
+    "label": "Público",
+    "tooltip": "Público — cualquiera, en cualquier servidor, puede ver esta publicación.",
+    "summary": "Cualquiera, en cualquier lugar de la red."
+  },
+  "server": {
+    "label": "Servidor",
+    "tooltip": "Servidor — solo los miembros de este servidor pueden ver esta publicación."
+  },
+  "audience": {
+    "label": "Círculo",
+    "tooltip": "Círculo — solo las personas del círculo indicado pueden ver esta publicación."
+  },
+  "community": {
+    "label": "Comunidad",
+    "summary": "Miembros de {{server}}."
+  },
+  "thisServer": "este servidor",
+  "onlyMe": {
+    "label": "Solo yo",
+    "summary": "Solo tú puedes verlo."
+  },
+  "yourCircles": "Tus círculos",
+  "yourGroups": "Tus grupos",
+  "to": "Para",
+  "postAudience": "Audiencia de la publicación",
+  "a11y": {
+    "audience": "{{label}}: {{value}}"
+  }
+}

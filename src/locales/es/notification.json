@@ -1,0 +1,11 @@
+{
+  "empty": "No hay notificaciones.",
+  "markRead": "Marcar como leída",
+  "dismiss": "Descartar",
+  "mention": "Te mencionó",
+  "react": "Reaccionó a tu publicación",
+  "follow": "Te siguió",
+  "circleInvite": "Te invitó a un círculo",
+  "groupInvite": "Te invitó a un grupo",
+  "reply": "Respondió a tu publicación"
+}

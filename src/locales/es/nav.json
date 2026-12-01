@@ -1,0 +1,31 @@
+{
+  "feed": "Feeds",
+  "circles": "Círculos",
+  "groups": "Grupos",
+  "bookmarks": "Marcadores",
+  "search": "Buscar",
+  "discover": "Descubrir",
+  "servers": "Servidores",
+  "notifications": "Notificaciones",
+  "notifyShort": "Avisos",
+  "profile": "Perfil y ajustes",
+  "myProfile": "Perfil",
+  "viewProfile": "Ver perfil",
+  "myCircles": "Mis círculos",
+  "admin": "Administración",
+  "serverAdmin": "Administración del servidor",
+  "settings": "Ajustes",
+  "logout": "Cerrar sesión",
+  "signIn": "Iniciar sesión",
+  "register": "Registrarse",
+  "pages": "Páginas",
+  "switchAccount": "Cambiar",
+  "addAccount": "Añadir cuenta",
+  "footer": {
+    "terms": "Términos",
+    "privacy": "Privacidad",
+    "rules": "Normas",
+    "poweredBy": "Funciona con Kowloon"
+  },
+  "pageError": "Algo salió mal en esta página."
+}

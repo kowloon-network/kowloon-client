@@ -1,0 +1,17 @@
+{
+  "title": "Reacciones",
+  "empty": "Aún no hay reacciones.",
+  "loadFailed": "No se pudieron cargar las reacciones.",
+  "failed": "La reacción falló.",
+  "summary_one": "{{emojis}}: {{count}} reacción",
+  "summary_many": "{{emojis}}: {{count}} reacciones",
+  "summary_other": "{{emojis}}: {{count}} reacciones",
+  "emojiCount_one": "{{emoji}}: {{count}} reacción",
+  "emojiCount_many": "{{emoji}}: {{count}} reacciones",
+  "emojiCount_other": "{{emoji}}: {{count}} reacciones",
+  "a11y": {
+    "showWho": "Muestra quién reaccionó",
+    "reactor": "{{name}} reaccionó con {{emoji}}",
+    "longPressHint": "Mantén pulsado para elegir una reacción"
+  }
+}

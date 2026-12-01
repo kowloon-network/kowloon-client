@@ -1,0 +1,39 @@
+{
+  "openPhoto": "افتح الصورة",
+  "sensitive": "حساس -- اضغط للعرض",
+  "composerPrompt": "أضف صورة…",
+  "empty": "لا توجد صور بعد.",
+  "photoCount_zero": "لا صور",
+  "photoCount_one": "صورة واحدة",
+  "photoCount_two": "صورتان",
+  "photoCount_few": "{{count, number}} صور",
+  "photoCount_many": "{{count, number}} صورةً",
+  "photoCount_other": "{{count, number}} صورة",
+  "viewer": {
+    "options": "خيارات الصورة",
+    "closeViewer": "أغلق عارض الصور",
+    "saveToPhotos": "حفظ في الصور",
+    "shareAsPost": "مشاركة كمنشور وسائط",
+    "permissionTitle": "الإذن مطلوب",
+    "permissionBody": "اسمح لـKowloon بإضافة الصور لحفظ الصور.",
+    "savedBody": "تم حفظ الصورة في صورك.",
+    "saveFailed": "تعذّر الحفظ",
+    "shareFailed": "تعذّرت المشاركة",
+    "unavailable": "غير متاح",
+    "sharingUnavailable": "المشاركة غير متاحة على هذا الجهاز.",
+    "noImage": "لم تُحدَّد أي صورة"
+  },
+  "audio": {
+    "alreadyPlaying": "هناك شيء قيد التشغيل بالفعل",
+    "playNow": "شغّل الآن",
+    "addToQueue": "أضف إلى قائمة الانتظار",
+    "showPlayer": "أظهر مشغل الصوت",
+    "hidePlayer": "أخفِ مشغل الصوت",
+    "stop": "أوقف المشغل وأغلقه",
+    "rewind": "رجوع {{seconds}} ثانية",
+    "forward": "تقديم {{seconds}} ثانية",
+    "previous": "المقطع السابق",
+    "next": "المقطع التالي",
+    "titleWithPosition": "{{title}}، المقطع {{index, number}} من {{total, number}}"
+  }
+}

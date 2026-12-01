@@ -1,0 +1,23 @@
+{
+  "categories": {
+    "spoilers": "حرق الأحداث",
+    "violence": "عنف",
+    "sexual": "محتوى جنسي",
+    "death": "موت أو حزن",
+    "selfharm": "إيذاء النفس",
+    "abuse": "إساءة",
+    "medical": "مواضيع طبية",
+    "flashing": "صور وامضة",
+    "drugs": "المخدرات والكحول",
+    "eating": "الأكل والوزن",
+    "bigotry": "تعصب أو شتائم",
+    "animals": "إيذاء الحيوانات",
+    "phobias": "الرهاب"
+  },
+  "choices": {
+    "show": "إظهار",
+    "warn": "تحذير",
+    "hide": "إخفاء"
+  },
+  "postHidden": "منشور مخفي ({{categories}})"
+}

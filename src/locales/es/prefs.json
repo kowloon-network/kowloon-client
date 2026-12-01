@@ -1,0 +1,88 @@
+{
+  "groups": {
+    "general": {
+      "label": "General"
+    },
+    "composing": {
+      "label": "Redacción"
+    },
+    "feed": {
+      "label": "Feed"
+    },
+    "contentWarnings": {
+      "label": "Avisos de contenido",
+      "hint": "Para las publicaciones con cada aviso: mostrarlas, avisar primero u ocultarlas."
+    },
+    "notifications": {
+      "label": "Notificaciones"
+    }
+  },
+  "items": {
+    "lang": {
+      "label": "Idioma",
+      "hint": "Los menús, botones y mensajes aparecen en este idioma. Automático sigue el idioma de tu dispositivo."
+    },
+    "defaultHomeScreen": {
+      "label": "Pantalla de inicio",
+      "hint": "Qué pantalla se abre al iniciar la app."
+    },
+    "discoverable": {
+      "label": "Sugerirme en Descubrir",
+      "hint": "Deja que quienes exploran Descubrir vean tu perfil y te añadan a un círculo."
+    },
+    "defaultPostType": {
+      "label": "Tipo de publicación predeterminado",
+      "hint": "Con qué tipo se abre el editor."
+    },
+    "defaultTo": {
+      "label": "Audiencia predeterminada",
+      "hint": "Quién puede ver una publicación nueva a menos que lo cambies."
+    },
+    "defaultcanReply": {
+      "label": "Quién puede responder de forma predeterminada"
+    },
+    "defaultcanReact": {
+      "label": "Quién puede reaccionar de forma predeterminada"
+    },
+    "defaultPostView": {
+      "label": "Tipos de publicación que se muestran en tu feed",
+      "hint": "El filtro predeterminado de tu cronología (coincide con la barra de filtros del feed)."
+    },
+    "showSensitiveMedia": {
+      "label": "Mostrar fotos sensibles sin difuminar"
+    },
+    "notifications_reply": {
+      "label": "Respuestas a tus publicaciones"
+    },
+    "notifications_react": {
+      "label": "Reacciones a tus publicaciones"
+    },
+    "notifications_mention": {
+      "label": "Menciones",
+      "hint": "Cuando alguien te etiqueta (@tú) en una publicación o respuesta."
+    },
+    "notifications_new_post": {
+      "label": "Publicaciones nuevas en tus feeds",
+      "hint": "Un recordatorio suave, como mucho una vez cada 12 horas."
+    },
+    "notifications_join_request": {
+      "label": "Solicitudes para unirse a grupos",
+      "hint": "Para los grupos que moderas."
+    },
+    "notifications_join_approved": {
+      "label": "Tu solicitud para unirte fue aprobada"
+    },
+    "notifications_toasts": {
+      "label": "Avisos emergentes en la app"
+    }
+  },
+  "homeScreen": {
+    "discover": "Descubrir",
+    "feed": "Feed",
+    "search": "Buscar",
+    "admin": "Administración"
+  },
+  "lang": {
+    "automatic": "Automático"
+  }
+}

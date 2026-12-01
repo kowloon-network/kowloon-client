@@ -1,0 +1,24 @@
+{
+  "allPages": "كل الصفحات",
+  "title": "الصفحات",
+  "empty": "لم تُنشر أي صفحات بعد.",
+  "folders": "المجلدات",
+  "pages": "الصفحات",
+  "wordCount_zero": "لا كلمات",
+  "wordCount_one": "كلمة واحدة",
+  "wordCount_two": "كلمتان",
+  "wordCount_few": "{{count, number}} كلمات",
+  "wordCount_many": "{{count, number}} كلمةً",
+  "wordCount_other": "{{count, number}} كلمة",
+  "page": "صفحة",
+  "folder": "مجلد",
+  "loadFailed": "تعذّر تحميل هذه الصفحة.",
+  "updatedAgo": "حُدّثت · {{time}}",
+  "shareHeading": "مشاركة الصفحة",
+  "shareAsPost": "مشاركة كمنشور",
+  "shareToApps": "مشاركة إلى تطبيقات أخرى",
+  "rssFeed": "خلاصة RSS",
+  "a11y": {
+    "share": "شارك الصفحة"
+  }
+}

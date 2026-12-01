@@ -1,0 +1,21 @@
+{
+  "bold": "عريض",
+  "italic": "مائل",
+  "underline": "تسطير",
+  "link": "رابط",
+  "unlink": "إزالة الرابط",
+  "blockquote": "اقتباس",
+  "undo": "تراجع",
+  "redo": "إعادة",
+  "strike": "يتوسطه خط",
+  "heading1": "عنوان 1",
+  "heading2": "عنوان 2",
+  "heading3": "عنوان 3",
+  "bulletList": "قائمة نقطية",
+  "orderedList": "قائمة مرقمة",
+  "codeBlock": "كتلة برمجية",
+  "code": "رمز برمجي",
+  "enterUrl": "أدخل عنوان URL",
+  "urlPlaceholder": "https://",
+  "setLink": "تطبيق"
+}
