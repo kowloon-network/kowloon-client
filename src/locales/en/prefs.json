@@ -18,6 +18,10 @@
     }
   },
   "items": {
+    "lang": {
+      "label": "Language",
+      "hint": "Menus, buttons and messages appear in this language. Automatic follows your device."
+    },
     "defaultHomeScreen": {
       "label": "Home screen",
       "hint": "Which screen opens when you launch the app."
@@ -77,5 +81,8 @@
     "feed": "Feed",
     "search": "Search",
     "admin": "Admin"
+  },
+  "lang": {
+    "automatic": "Automatic"
   }
 }

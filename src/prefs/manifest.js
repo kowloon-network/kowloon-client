@@ -16,6 +16,11 @@
 //   audience     — a Kowloon audience (public / server / circle / group); the
 //                  platform supplies the picker (mobile: AudienceSelector)
 //   timezone     — an IANA time zone; platform supplies the picker
+//   language     — the interface language. Options come from the phrasebook
+//                  (languagePickerOptions() in @kowloon/client/locales: the
+//                  ENABLED languages, each in its own name, after
+//                  "Automatic" = ""); the platform hides the row when that
+//                  returns null (only one language enabled).
 
 import { CW_CATEGORIES, CW_CHOICES } from "../contentWarnings.js";
 
@@ -53,6 +58,16 @@ const POST_TYPE_OPTIONS = [
 
 export const PREFS = [
   // General
+  {
+    // "" = Automatic: follow the device / browser language. Otherwise a
+    // language code. The server writes push text and emails in it too.
+    key: "lang",
+    group: "general",
+    type: "language",
+    label: "Language",
+    hint: "Menus, buttons and messages appear in this language. Automatic follows your device.",
+    default: "",
+  },
   {
     key: "defaultHomeScreen",
     group: "general",
@@ -197,10 +212,6 @@ export const PREFS = [
   //   per-EVENT zone, not a user pref.)
   // - `theme`: mobile has no dark mode yet; the web frontend sets its theme via
   //   its own screen.
-  // - `lang`: the app auto-detects language from the OS (expo-localization on
-  //   mobile, browser LanguageDetector on web). `prefs.lang` stays in the User
-  //   schema as the future OVERRIDE slot (empty = follow OS); an override picker
-  //   gets added here, defaulting to "Automatic", when i18n + a 2nd language ship.
 ];
 
 // Translated text for the settings screen. The English above stays as the
