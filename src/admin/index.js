@@ -777,8 +777,65 @@ export class AdminClient {
     return `${base}/admin/backup/${encodeURIComponent(jobId)}/download`;
   }
 
-  async restoreFromFile(file) {
+  // Upload a backup archive and queue a restore. The archive goes up in
+  // parts (one modest request each, streamed into storage on the server), so
+  // archives of many GB get through -- a single multi-GB request was held in
+  // server memory, capped at 512 MB, and cut off by proxy/Node timeouts.
+  // onProgress({ sent, total }) after each part; `signal` aborts.
+  async restoreFromFile(file, { onProgress, signal, retries = 3 } = {}) {
     if (!file) throw new ValidationError('file is required');
+    const name = file.name || 'archive.tar.gz';
+    const total = file.size;
+
+    let started;
+    try {
+      started = await this.http.post('/admin/backup/restore/uploads', { name, size: total }, { signal });
+    } catch (err) {
+      // A server from before part-by-part uploads: send it whole.
+      if (err?.status === 404 || err?.statusCode === 404) return this._restoreFromFileWhole(file);
+      throw err;
+    }
+    const { key, uploadId, partSize } = started;
+    const qs = (extra) => new URLSearchParams({ key, uploadId, ...extra }).toString();
+
+    try {
+      let sent = 0;
+      if (onProgress) onProgress({ sent, total });
+      const parts = Math.max(1, Math.ceil(total / partSize));
+      for (let i = 0; i < parts; i++) {
+        const chunk = file.slice(i * partSize, Math.min(total, (i + 1) * partSize));
+        const url = this.http._buildUrl(`/admin/backup/restore/uploads/part?${qs({ partNumber: String(i + 1) })}`);
+        for (let attempt = 1; ; attempt++) {
+          const token = await this.http.getToken();
+          const headers = { 'Content-Type': 'application/octet-stream' };
+          if (token) headers['Authorization'] = `Bearer ${token}`;
+          let response;
+          let body;
+          try {
+            response = await fetch(url, { method: 'PUT', headers, body: chunk, signal });
+            body = this.http.parseRawBody(await response.text());
+          } catch (err) {
+            if (signal?.aborted || attempt >= retries) throw err;
+            continue; // network hiccup: send this part again
+          }
+          if (response.ok) break;
+          // Client errors won't get better on retry; 5xx and 429 might.
+          if (attempt >= retries || (response.status < 500 && response.status !== 429)) {
+            throw await this.http.rawResponseError(response.status, body, { url, method: 'PUT', token, fallback: 'Restore upload failed' });
+          }
+        }
+        sent += chunk.size;
+        if (onProgress) onProgress({ sent, total });
+      }
+      return await this.http.post('/admin/backup/restore/uploads/complete', { key, uploadId, size: total, name }, { signal });
+    } catch (err) {
+      // Best effort: don't leave the parts sitting in storage.
+      this.http.delete('/admin/backup/restore/uploads', { params: { key, uploadId } }).catch(() => {});
+      throw err;
+    }
+  }
+
+  async _restoreFromFileWhole(file) {
     const formData = new FormData();
     formData.append('archive', file, file.name || 'archive.tar.gz');
 

@@ -719,6 +719,7 @@
     "chooseArchive": "Choose archive...",
     "understand": "I understand this replaces what's on the server now.",
     "startingRestore": "Starting restore...",
+    "uploadingRestore": "Uploading {{sent}} of {{total}}...",
     "restoreNow": "Restore now"
   },
   "logs": {
