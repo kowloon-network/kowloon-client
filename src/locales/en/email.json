@@ -1,0 +1,53 @@
+{
+  "footer": "This email was sent by {{site}} ({{domain}}). If you didn't expect it, you can ignore it.",
+  "copyLink": "Or copy this link:",
+  "invite": {
+    "subject": "You're invited to {{site}}",
+    "intro": "You've been invited to join <strong>{{site}}</strong>, a federated social network.",
+    "body": "Click the button below to create your account. This invite is for <code>{{email}}</code> only.",
+    "button": "Accept Invitation"
+  },
+  "verify": {
+    "subject": "Verify your email address for {{site}}",
+    "intro": "Thanks for signing up for <strong>{{site}}</strong>!",
+    "body": "Click the button below to verify your email address. This link expires in 24 hours.",
+    "button": "Verify Email Address",
+    "ignore": "If you didn't create an account, you can ignore this email."
+  },
+  "reset": {
+    "subject": "Reset your {{site}} password",
+    "intro": "We received a request to reset your password on <strong>{{site}}</strong>.",
+    "body": "Click the button below to choose a new password. This link expires in 1 hour.",
+    "button": "Reset Password",
+    "ignore": "If you didn't request a password reset, you can ignore this email."
+  },
+  "exportReady": {
+    "subject": "Your {{site}} data is ready to download",
+    "intro": "The copy of your data from <strong>{{site}}</strong> is ready.",
+    "body_one": "Sign in and download it from your settings page. It stays there for {{count}} day, then it's deleted.",
+    "body_other": "Sign in and download it from your settings page. It stays there for {{count}} days, then it's deleted.",
+    "button": "Open settings",
+    "warning": "If you didn't ask for this, someone may have your password: change it from the same page."
+  },
+  "backupReady": {
+    "subject": "Your {{site}} backup is ready",
+    "database": "Your <strong>{{site}}</strong> database backup is ready.",
+    "databaseSize": "Your <strong>{{site}}</strong> database backup is ready ({{size}}).",
+    "full": "Your <strong>{{site}}</strong> full backup (database and uploaded files) is ready.",
+    "fullSize": "Your <strong>{{site}}</strong> full backup (database and uploaded files) is ready ({{size}}).",
+    "where": "Download it from <strong>Settings &rarr; Maintenance</strong> while signed in as an admin.",
+    "button": "Open Maintenance",
+    "keepCopy": "The backup stays on the server until you delete it there. Keep a copy somewhere else too: a backup on the same machine won't help if the machine is lost."
+  },
+  "backupFailed": {
+    "subject": "{{site}} backup failed",
+    "database": "A database backup of <strong>{{site}}</strong> failed.",
+    "full": "A full backup of <strong>{{site}}</strong> failed.",
+    "scheduledDatabase": "A scheduled database backup of <strong>{{site}}</strong> failed.",
+    "scheduledFull": "A scheduled full backup of <strong>{{site}}</strong> failed.",
+    "error": "The error was:",
+    "retryScheduled": "The server will try again within the hour. If it keeps failing, check that there's enough free disk space, or ask whoever runs the server.",
+    "retry": "You can try again from Settings &rarr; Maintenance.",
+    "button": "Open Maintenance"
+  }
+}

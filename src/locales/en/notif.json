@@ -64,7 +64,12 @@
     "cwSensitive": "A moderator marked the photos in your $t(notif.objects.{{what}}) as sensitive.",
     "cwRemoved": "A moderator removed the content warning from your $t(notif.objects.{{what}}).",
     "groupMadeAdmin": "You're now an admin of \"{{group}}\"",
-    "groupMadeModerator": "You're now a moderator of \"{{group}}\""
+    "groupMadeModerator": "You're now a moderator of \"{{group}}\"",
+    "staffDefederated": "{{who}} (moderator) defederated {{domain}}.",
+    "staffDefederatedReason": "{{who}} (moderator) defederated {{domain}}. Reason: {{reason}}",
+    "staffRefederated": "{{who}} (moderator) moved {{domain}} from Defederated to Blocked, so it's federating again.",
+    "staffRefederatedReason": "{{who}} (moderator) moved {{domain}} from Defederated to Blocked, so it's federating again. Reason: {{reason}}",
+    "staffLifted": "{{who}} (moderator) lifted the defederation of {{domain}}."
   },
   "objects": {
     "post": "post",
