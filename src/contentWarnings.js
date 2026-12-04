@@ -14,6 +14,7 @@ export const CW_CATEGORIES = [
   { key: 'spoilers', label: 'Spoilers' },
   { key: 'violence', label: 'Violence' },
   { key: 'sexual', label: 'Sexual content' },
+  { key: 'nudity', label: 'Nudity' },
   { key: 'death', label: 'Death or grief' },
   { key: 'selfharm', label: 'Self-harm' },
   { key: 'abuse', label: 'Abuse' },
