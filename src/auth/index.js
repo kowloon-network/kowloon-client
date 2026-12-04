@@ -39,8 +39,14 @@ export class AuthClient {
    */
   async getToken() {
     if (this._tokenLoaded) return this._token;
-    this._token = (await getToken('kowloon_token', this.storage)) || null;
-    this._tokenLoaded = true;
+    const stored = (await getToken('kowloon_token', this.storage)) || null;
+    // A login/setSession/logout may have landed while the storage read was
+    // in flight; it wins. Overwriting it here dropped a fresh login's token
+    // for the rest of the session (every request then went out signed out).
+    if (!this._tokenLoaded) {
+      this._token = stored;
+      this._tokenLoaded = true;
+    }
     return this._token;
   }
 
@@ -281,6 +287,7 @@ export class AuthClient {
 
     if (response?.token) {
       this._token = response.token;
+      this._tokenLoaded = true;
       await setToken(this._token, 'kowloon_token', this.storage);
     }
 
@@ -342,6 +349,7 @@ export class AuthClient {
     const response = await this.http.post('/auth/sign-out-everywhere', {});
     if (response?.token) {
       this._token = response.token;
+      this._tokenLoaded = true;
       await setToken(this._token, 'kowloon_token', this.storage);
     }
     return response;
