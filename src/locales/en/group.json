@@ -80,7 +80,7 @@
   "restrictToCircle": "Restrict to a circle",
   "vis": {
     "public": "Public",
-    "server": "Server",
+    "server": "Community",
     "privateCircle": "Private circle",
     "private": "Private",
     "publicSummary": "Anyone on the network can find and join.",
