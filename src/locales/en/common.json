@@ -62,5 +62,19 @@
     "hour": "{{count}}h",
     "day": "{{count}}d",
     "week": "{{count}}w"
+  },
+  "noAccess": "You don't have permission to see this.",
+  "connectionFailed": "Couldn't connect. Check your connection and try again.",
+  "notFound": {
+    "generic": "Not found",
+    "group": "Group not found",
+    "post": "Post not found",
+    "reply": "Reply not found",
+    "circle": "Circle not found",
+    "bookmark": "Bookmark not found",
+    "page": "Page not found",
+    "event": "Event not found",
+    "person": "Person not found",
+    "server": "Server not found"
   }
 }

@@ -58,5 +58,11 @@
     "tabs": "Server sections",
     "openPage": "Open page {{title}}",
     "stat": "{{value}} {{label}}"
+  },
+  "error": {
+    "title": "Can't open this server",
+    "unreachable": "Couldn't reach {{domain}}. It may be down, or it isn't a Kowloon server.",
+    "notKowloon": "{{domain}} answered, but it isn't a Kowloon server.",
+    "defederated": "Your server doesn't connect with {{domain}}."
   }
 }

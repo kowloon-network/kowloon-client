@@ -59,5 +59,11 @@
     "tabs": "Secciones del servidor",
     "openPage": "Abrir la página {{title}}",
     "stat": "{{value}} {{label}}"
+  },
+  "error": {
+    "title": "No se puede abrir este servidor",
+    "unreachable": "No se pudo conectar con {{domain}}. Puede que esté caído o que no sea un servidor de Kowloon.",
+    "notKowloon": "{{domain}} respondió, pero no es un servidor de Kowloon.",
+    "defederated": "Tu servidor no se conecta con {{domain}}."
   }
 }

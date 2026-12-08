@@ -136,6 +136,7 @@
   "useCurrentLocation": "Usar ubicación actual",
   "currentLocation": "Ubicación actual",
   "searchPlace": "Buscar un lugar",
+  "locationHint": "Escribe un pueblo, una ciudad o una dirección, o usa tu ubicación actual.",
   "noMatches": "Sin resultados",
   "unknownPlace": "Desconocido",
   "searchFailed": "La búsqueda falló.",

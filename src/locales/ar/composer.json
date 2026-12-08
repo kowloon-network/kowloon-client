@@ -139,6 +139,7 @@
   "useCurrentLocation": "استخدم الموقع الحالي",
   "currentLocation": "الموقع الحالي",
   "searchPlace": "ابحث عن مكان",
+  "locationHint": "اكتب اسم بلدة أو مدينة أو عنوانًا، أو استخدم موقعك الحالي.",
   "noMatches": "لا توجد نتائج مطابقة",
   "unknownPlace": "غير معروف",
   "searchFailed": "فشل البحث.",

@@ -62,5 +62,11 @@
     "tabs": "أقسام الخادم",
     "openPage": "فتح صفحة {{title}}",
     "stat": "{{value}} {{label}}"
+  },
+  "error": {
+    "title": "تعذّر فتح هذا الخادم",
+    "unreachable": "تعذّر الوصول إلى {{domain}}. ربما يكون متوقفًا، أو ليس خادم Kowloon.",
+    "notKowloon": "استجاب {{domain}}، لكنه ليس خادم Kowloon.",
+    "defederated": "خادمك لا يتصل بـ {{domain}}."
   }
 }

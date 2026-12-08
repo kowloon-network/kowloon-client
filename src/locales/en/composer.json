@@ -135,6 +135,7 @@
   "useCurrentLocation": "Use current location",
   "currentLocation": "Current location",
   "searchPlace": "Search for a place",
+  "locationHint": "Type a town, city or address, or use your current location above.",
   "noMatches": "No matches",
   "unknownPlace": "Unknown",
   "searchFailed": "Search failed.",

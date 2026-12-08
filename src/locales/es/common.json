@@ -64,5 +64,19 @@
     "hour": "{{count}} h",
     "day": "{{count}} d",
     "week": "{{count}} sem"
+  },
+  "noAccess": "No tienes permiso para ver esto.",
+  "connectionFailed": "No se pudo conectar. Revisa tu conexión e inténtalo de nuevo.",
+  "notFound": {
+    "generic": "No encontrado",
+    "group": "Grupo no encontrado",
+    "post": "Publicación no encontrada",
+    "reply": "Respuesta no encontrada",
+    "circle": "Círculo no encontrado",
+    "bookmark": "Marcador no encontrado",
+    "page": "Página no encontrada",
+    "event": "Evento no encontrado",
+    "person": "Persona no encontrada",
+    "server": "Servidor no encontrado"
   }
 }
