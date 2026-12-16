@@ -17,6 +17,7 @@
   "reset": {
     "subject": "Restablece tu contraseña de {{site}}",
     "intro": "Recibimos una solicitud para restablecer tu contraseña en <strong>{{site}}</strong>.",
+    "username": "Tu nombre de usuario es <strong>{{username}}</strong>.",
     "body": "Pulsa el botón de abajo para elegir una contraseña nueva. Este enlace caduca en 1 hora.",
     "button": "Restablecer contraseña",
     "ignore": "Si no pediste restablecer tu contraseña, puedes ignorar este correo."

@@ -17,6 +17,7 @@
   "reset": {
     "subject": "Reset your {{site}} password",
     "intro": "We received a request to reset your password on <strong>{{site}}</strong>.",
+    "username": "Your username is <strong>{{username}}</strong>.",
     "body": "Click the button below to choose a new password. This link expires in 1 hour.",
     "button": "Reset Password",
     "ignore": "If you didn't request a password reset, you can ignore this email."
