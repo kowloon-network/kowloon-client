@@ -295,17 +295,20 @@ export class AuthClient {
   }
 
   /**
-   * Ask the server to email a password-reset link. Works signed out. The
-   * server answers the same whether or not the address is registered, so
-   * this never reveals who has an account. The link opens the server's
-   * web reset page.
+   * Ask the server to email a password-reset link. Works signed out. Pass
+   * the account's email, or its username / Kowloon ID for people who forgot
+   * which email they used; the link always goes to the email on file. The
+   * server answers the same whether or not the account exists, so this never
+   * reveals who has one. The link opens the server's web reset page.
    * @param {Object} options
-   * @param {string} options.email
+   * @param {string} [options.email]
+   * @param {string} [options.username] "ann", "@ann" or "@ann@this.server"
    * @returns {Promise<{ok: boolean, message: string}>}
    */
-  async requestPasswordReset({ email } = {}) {
-    if (!email) throw new AuthenticationError('Email is required');
-    return await this.http.post('/auth/forgot-password', { email: email.trim() });
+  async requestPasswordReset({ email, username } = {}) {
+    if (email) return await this.http.post('/auth/forgot-password', { email: email.trim() });
+    if (username) return await this.http.post('/auth/forgot-password', { username: username.trim() });
+    throw new AuthenticationError('Email or username is required');
   }
 
   /**
