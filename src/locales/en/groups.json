@@ -12,5 +12,9 @@
   "nothingToBrowseHint": "Be the first to start one.",
   "loadMineFailed": "Couldn't load your groups.",
   "totalCount_one": "{{count, number}} group",
-  "totalCount_other": "{{count, number}} groups"
+  "totalCount_other": "{{count, number}} groups",
+  "feedTab": "Posts",
+  "feedEmpty": "Posts from your groups will show up here.",
+  "feedEmptyHint": "Join a group under Browse, or start your own.",
+  "feedLoadFailed": "Couldn't load your groups' posts."
 }

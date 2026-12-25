@@ -16,5 +16,9 @@
   "totalCount_two": "مجموعتان",
   "totalCount_few": "{{count, number}} مجموعات",
   "totalCount_many": "{{count, number}} مجموعةً",
-  "totalCount_other": "{{count, number}} مجموعة"
+  "totalCount_other": "{{count, number}} مجموعة",
+  "feedTab": "المنشورات",
+  "feedEmpty": "ستظهر هنا منشورات مجموعاتك.",
+  "feedEmptyHint": "انضم إلى مجموعة من قسم التصفح، أو أنشئ مجموعتك.",
+  "feedLoadFailed": "تعذّر تحميل منشورات مجموعاتك."
 }

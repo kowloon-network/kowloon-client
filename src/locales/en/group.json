@@ -177,5 +177,33 @@
       "block": "{{name}} was blocked from the group",
       "unblock": "{{name}} was unblocked"
     }
-  }
+  },
+  "tab": {
+    "posts": "Posts",
+    "about": "About",
+    "members": "Members",
+    "media": "Media",
+    "events": "Events"
+  },
+  "writeSomething": "Write something...",
+  "pinnedLabel": "Pinned",
+  "pinPost": "Pin to group",
+  "unpinPost": "Unpin",
+  "pinnedToast": "Pinned to the group.",
+  "unpinnedToast": "Unpinned.",
+  "pinFailed": "Couldn't pin that post.",
+  "inGroup": "in {{name}}",
+  "rules": "Rules",
+  "rulesPlaceholder": "What members should know before posting (optional)",
+  "noRules": "No rules yet.",
+  "startedBy": "Started by",
+  "startedOn": "Started {{date}}",
+  "description": "About this group",
+  "noDescription": "No description yet.",
+  "noMedia": "No photos or videos yet.",
+  "noEvents": "No events yet.",
+  "upcoming": "Upcoming",
+  "past": "Past",
+  "noPosts": "No posts yet.",
+  "noPostsMember": "No posts yet. Start the conversation."
 }

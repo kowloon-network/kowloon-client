@@ -178,5 +178,33 @@
       "block": "{{name}} fue bloqueado en el grupo",
       "unblock": "{{name}} fue desbloqueado"
     }
-  }
+  },
+  "tab": {
+    "posts": "Publicaciones",
+    "about": "Información",
+    "members": "Miembros",
+    "media": "Multimedia",
+    "events": "Eventos"
+  },
+  "writeSomething": "Escribe algo...",
+  "pinnedLabel": "Fijada",
+  "pinPost": "Fijar en el grupo",
+  "unpinPost": "Dejar de fijar",
+  "pinnedToast": "Fijada en el grupo.",
+  "unpinnedToast": "Ya no está fijada.",
+  "pinFailed": "No se pudo fijar la publicación.",
+  "inGroup": "en {{name}}",
+  "rules": "Normas",
+  "rulesPlaceholder": "Lo que los miembros deben saber antes de publicar (opcional)",
+  "noRules": "Todavía no hay normas.",
+  "startedBy": "Creado por",
+  "startedOn": "Creado el {{date}}",
+  "description": "Sobre este grupo",
+  "noDescription": "Todavía no hay descripción.",
+  "noMedia": "Todavía no hay fotos ni vídeos.",
+  "noEvents": "Todavía no hay eventos.",
+  "upcoming": "Próximos",
+  "past": "Pasados",
+  "noPosts": "Todavía no hay publicaciones.",
+  "noPostsMember": "Todavía no hay publicaciones. Empieza la conversación."
 }

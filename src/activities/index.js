@@ -455,13 +455,14 @@ export class ActivitiesClient {
    * @returns {Promise<Object>}
    */
   async createGroup(options) {
-    const { name, description, location, icon, image, to, membershipPolicy, rsvpPolicy } = options;
+    const { name, description, location, icon, image, to, membershipPolicy, rsvpPolicy, rules } = options;
     if (!name || typeof name !== 'string') throw new ValidationError('Group name is required');
 
     const object = { type: 'Group', name, summary: description || '' };
     if (location) object.location = location;
     if (icon) object.icon = icon;
     if (image) object.image = image;
+    if (rules) object.rules = rules;
     const policy = rsvpPolicy || membershipPolicy;
     if (policy) object.rsvpPolicy = policy;
 
@@ -479,7 +480,7 @@ export class ActivitiesClient {
    * @returns {Promise<Object>}
    */
   async updateGroup(options) {
-    const { groupId, name, description, location, icon, image, to, membershipPolicy } = options;
+    const { groupId, name, description, location, icon, image, to, membershipPolicy, rules } = options;
     if (!groupId) throw new ValidationError('groupId is required');
 
     const object = {};
@@ -488,6 +489,7 @@ export class ActivitiesClient {
     if (location !== undefined) object.location = location;
     if (icon !== undefined) object.icon = icon;
     if (image !== undefined) object.image = image;
+    if (rules !== undefined) object.rules = rules;
     if (membershipPolicy !== undefined) object.rsvpPolicy = membershipPolicy;
     // Inside `object`: the Update handler only patches from activity.object.
     // On the activity itself it was ignored, so visibility changes never

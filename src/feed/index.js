@@ -168,6 +168,34 @@ export class FeedClient {
   }
 
   /**
+   * "Your groups": posts from every group the signed-in user has joined,
+   * newest first. Each post carries `group: { id, name, icon }`.
+   * @param {Object} [options]
+   * @param {number} [options.page]
+   * @param {string} [options.type]
+   */
+  async getMyGroupsFeed(options = {}) {
+    const params = {};
+    if (options.page) params.page = options.page;
+    if (options.type) params.type = options.type;
+    return await this.http.get('/groups/feed', { params });
+  }
+
+  /**
+   * Pin or unpin a post in a group (owner, admins and moderators; max 3).
+   * @param {Object} options
+   * @param {string} options.groupId
+   * @param {string} options.postId
+   * @param {boolean} [options.pinned=true]
+   * @returns {Promise<{pinnedPosts: string[]}>}
+   */
+  async pinGroupPost({ groupId, postId, pinned = true } = {}) {
+    if (!groupId) throw new ValidationError('groupId is required');
+    if (!postId) throw new ValidationError('postId is required');
+    return await this.http.post(`/groups/${encodeURIComponent(groupId)}/pin`, { postId, pinned });
+  }
+
+  /**
    * Get posts by a specific user
    * @param {Object} options
    * @param {string} options.userId

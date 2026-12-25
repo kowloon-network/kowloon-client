@@ -13,5 +13,9 @@
   "loadMineFailed": "No se pudieron cargar tus grupos.",
   "totalCount_one": "{{count, number}} grupo",
   "totalCount_many": "{{count, number}} grupos",
-  "totalCount_other": "{{count, number}} grupos"
+  "totalCount_other": "{{count, number}} grupos",
+  "feedTab": "Publicaciones",
+  "feedEmpty": "Aquí aparecerán las publicaciones de tus grupos.",
+  "feedEmptyHint": "Únete a un grupo en Explorar o crea el tuyo.",
+  "feedLoadFailed": "No se pudieron cargar las publicaciones de tus grupos."
 }
