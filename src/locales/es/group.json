@@ -206,5 +206,14 @@
   "upcoming": "Próximos",
   "past": "Pasados",
   "noPosts": "Todavía no hay publicaciones.",
-  "noPostsMember": "Todavía no hay publicaciones. Empieza la conversación."
+  "noPostsMember": "Todavía no hay publicaciones. Empieza la conversación.",
+  "manage": "Gestionar",
+  "manageTitle": "Gestionar el grupo",
+  "moreOptions": "Más opciones",
+  "joinRequests": "Solicitudes para unirse",
+  "blockedPeople": "Personas bloqueadas",
+  "editGroup": "Editar el grupo",
+  "deleteGroup": "Eliminar el grupo",
+  "pendingBadge": "{{count}} en espera",
+  "joinedHint": "Sale del grupo"
 }

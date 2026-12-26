@@ -209,5 +209,14 @@
   "upcoming": "القادمة",
   "past": "السابقة",
   "noPosts": "لا توجد منشورات بعد.",
-  "noPostsMember": "لا توجد منشورات بعد. ابدأ المحادثة."
+  "noPostsMember": "لا توجد منشورات بعد. ابدأ المحادثة.",
+  "manage": "إدارة",
+  "manageTitle": "إدارة المجموعة",
+  "moreOptions": "خيارات أخرى",
+  "joinRequests": "طلبات الانضمام",
+  "blockedPeople": "الأشخاص المحظورون",
+  "editGroup": "تعديل المجموعة",
+  "deleteGroup": "حذف المجموعة",
+  "pendingBadge": "{{count}} بانتظار الموافقة",
+  "joinedHint": "يغادر المجموعة"
 }

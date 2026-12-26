@@ -205,5 +205,14 @@
   "upcoming": "Upcoming",
   "past": "Past",
   "noPosts": "No posts yet.",
-  "noPostsMember": "No posts yet. Start the conversation."
+  "noPostsMember": "No posts yet. Start the conversation.",
+  "manage": "Manage",
+  "manageTitle": "Manage group",
+  "moreOptions": "More options",
+  "joinRequests": "Join requests",
+  "blockedPeople": "Blocked people",
+  "editGroup": "Edit group",
+  "deleteGroup": "Delete group",
+  "pendingBadge": "{{count}} waiting",
+  "joinedHint": "Leaves the group"
 }
